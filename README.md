@@ -2,13 +2,13 @@
 
 **Dashboard Power BI ekonomi dan kesejahteraan 38 provinsi Indonesia · Data resmi BPS · 2024–2025**
 
-[![Power BI](https://img.shields.io/badge/Power%20BI-Live%20report-F2C811?logo=powerbi&logoColor=black)](https://app.powerbi.com/groups/me/reports/98ac318f-4a50-45b4-bb5c-eee01bffa71f)
+[![Power BI](https://img.shields.io/badge/Power%20BI-Live%20report-F2C811?logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiNTY0NGQxOGYtMzI1MC00NGZjLWE1YTAtZjc3NTUwN2IwOGIyIiwidCI6IjgyMTE5NTA1LTdmNTYtNGUxZC04NTlhLWJiZWFjODNhNzhhMCIsImMiOjEwfQ%3D%3D)
 [![Laporan](https://img.shields.io/badge/Laporan%20insight-PDF-007C75)](docs/Laporan_Insight_IRI.pdf)
 [![Sumber](https://img.shields.io/badge/Sumber-BPS-112E42)](#sumber-data)
 
 | | |
 |---|---|
-| **Power BI live** | [Buka di Power BI Service](https://app.powerbi.com/groups/me/reports/98ac318f-4a50-45b4-bb5c-eee01bffa71f) (masuk dengan akun Power BI) |
+| **Power BI live** | [Buka dashboard interaktif](https://app.powerbi.com/view?r=eyJrIjoiNTY0NGQxOGYtMzI1MC00NGZjLWE1YTAtZjc3NTUwN2IwOGIyIiwidCI6IjgyMTE5NTA1LTdmNTYtNGUxZC04NTlhLWJiZWFjODNhNzhhMCIsImMiOjEwfQ%3D%3D) (publik, tanpa login) |
 | **File Power BI** | [Indonesia_Regional_Intelligence.pbix](powerbi/Indonesia_Regional_Intelligence.pbix) (data tertanam, buka di Power BI Desktop) |
 | **Laporan insight** | [PDF](docs/Laporan_Insight_IRI.pdf) · [DOCX](docs/Laporan_Insight_IRI.docx) |
 | **Cakupan** | 38 provinsi + angka nasional · 581 observasi · 9 tabel BPS |
