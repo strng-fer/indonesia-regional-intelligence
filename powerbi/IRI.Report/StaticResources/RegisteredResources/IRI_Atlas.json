@@ -1,0 +1,49 @@
+{
+  "name": "IRI Atlas",
+  "dataColors": [
+    "#007C75",
+    "#B85A27",
+    "#3167A0",
+    "#5E8C31",
+    "#7A4E8C",
+    "#C9A227",
+    "#4C9AA8",
+    "#8C5A3C"
+  ],
+  "foreground": "#112E42",
+  "foregroundNeutralSecondary": "#4A6170",
+  "foregroundNeutralTertiary": "#8197A3",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F1F5F6",
+  "backgroundNeutral": "#D5E0E3",
+  "tableAccent": "#007C75",
+  "good": "#5E8C31",
+  "neutral": "#C9A227",
+  "bad": "#B85A27",
+  "maximum": "#007C75",
+  "center": "#E7EFEF",
+  "minimum": "#B85A27",
+  "hyperlink": "#3167A0",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 26,
+      "color": "#007C75"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13,
+      "color": "#112E42"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#112E42"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#4A6170"
+    }
+  }
+}

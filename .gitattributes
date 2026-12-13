@@ -1,0 +1,3 @@
+# Store every file byte-for-byte. Raw BPS archives and processed CSVs are verified by SHA-256
+# and embedded in the Power BI model, so line-ending conversion would break those checks.
+* -text

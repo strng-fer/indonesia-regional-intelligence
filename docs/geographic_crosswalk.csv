@@ -1,0 +1,348 @@
+source_id,source_name,region_code,region_name
+IPM_2024,Aceh,1100000,Aceh
+IPM_2024,Sumatera Utara,1200000,Sumatera Utara
+IPM_2024,Sumatera Barat,1300000,Sumatera Barat
+IPM_2024,Riau,1400000,Riau
+IPM_2024,Jambi,1500000,Jambi
+IPM_2024,Sumatera Selatan,1600000,Sumatera Selatan
+IPM_2024,Bengkulu,1700000,Bengkulu
+IPM_2024,Lampung,1800000,Lampung
+IPM_2024,Kepulauan Bangka Belitung,1900000,Kepulauan Bangka Belitung
+IPM_2024,Kepulauan Riau,2100000,Kepulauan Riau
+IPM_2024,DKI Jakarta,3100000,DKI Jakarta
+IPM_2024,Jawa Barat,3200000,Jawa Barat
+IPM_2024,Jawa Tengah,3300000,Jawa Tengah
+IPM_2024,DI Yogyakarta,3400000,DI Yogyakarta
+IPM_2024,Jawa Timur,3500000,Jawa Timur
+IPM_2024,Banten,3600000,Banten
+IPM_2024,Bali,5100000,Bali
+IPM_2024,Nusa Tenggara Barat,5200000,Nusa Tenggara Barat
+IPM_2024,Nusa Tenggara Timur,5300000,Nusa Tenggara Timur
+IPM_2024,Kalimantan Barat,6100000,Kalimantan Barat
+IPM_2024,Kalimantan Tengah,6200000,Kalimantan Tengah
+IPM_2024,Kalimantan Selatan,6300000,Kalimantan Selatan
+IPM_2024,Kalimantan Timur,6400000,Kalimantan Timur
+IPM_2024,Kalimantan Utara,6500000,Kalimantan Utara
+IPM_2024,Sulawesi Utara,7100000,Sulawesi Utara
+IPM_2024,Sulawesi Tengah,7200000,Sulawesi Tengah
+IPM_2024,Sulawesi Selatan,7300000,Sulawesi Selatan
+IPM_2024,Sulawesi Tenggara,7400000,Sulawesi Tenggara
+IPM_2024,Gorontalo,7500000,Gorontalo
+IPM_2024,Sulawesi Barat,7600000,Sulawesi Barat
+IPM_2024,Maluku,8100000,Maluku
+IPM_2024,Maluku Utara,8200000,Maluku Utara
+IPM_2024,Papua Barat,9100000,Papua Barat
+IPM_2024,Papua Barat Daya,9200000,Papua Barat Daya
+IPM_2024,Papua,9400000,Papua
+IPM_2024,Papua Selatan,9500000,Papua Selatan
+IPM_2024,Papua Tengah,9600000,Papua Tengah
+IPM_2024,Papua Pegunungan,9700000,Papua Pegunungan
+IPM_2024,Indonesia,0000000,Indonesia
+IPM_2025,Aceh,1100000,Aceh
+IPM_2025,Sumatera Utara,1200000,Sumatera Utara
+IPM_2025,Sumatera Barat,1300000,Sumatera Barat
+IPM_2025,Riau,1400000,Riau
+IPM_2025,Jambi,1500000,Jambi
+IPM_2025,Sumatera Selatan,1600000,Sumatera Selatan
+IPM_2025,Bengkulu,1700000,Bengkulu
+IPM_2025,Lampung,1800000,Lampung
+IPM_2025,Kepulauan Bangka Belitung,1900000,Kepulauan Bangka Belitung
+IPM_2025,Kepulauan Riau,2100000,Kepulauan Riau
+IPM_2025,DKI Jakarta,3100000,DKI Jakarta
+IPM_2025,Jawa Barat,3200000,Jawa Barat
+IPM_2025,Jawa Tengah,3300000,Jawa Tengah
+IPM_2025,DI Yogyakarta,3400000,DI Yogyakarta
+IPM_2025,Jawa Timur,3500000,Jawa Timur
+IPM_2025,Banten,3600000,Banten
+IPM_2025,Bali,5100000,Bali
+IPM_2025,Nusa Tenggara Barat,5200000,Nusa Tenggara Barat
+IPM_2025,Nusa Tenggara Timur,5300000,Nusa Tenggara Timur
+IPM_2025,Kalimantan Barat,6100000,Kalimantan Barat
+IPM_2025,Kalimantan Tengah,6200000,Kalimantan Tengah
+IPM_2025,Kalimantan Selatan,6300000,Kalimantan Selatan
+IPM_2025,Kalimantan Timur,6400000,Kalimantan Timur
+IPM_2025,Kalimantan Utara,6500000,Kalimantan Utara
+IPM_2025,Sulawesi Utara,7100000,Sulawesi Utara
+IPM_2025,Sulawesi Tengah,7200000,Sulawesi Tengah
+IPM_2025,Sulawesi Selatan,7300000,Sulawesi Selatan
+IPM_2025,Sulawesi Tenggara,7400000,Sulawesi Tenggara
+IPM_2025,Gorontalo,7500000,Gorontalo
+IPM_2025,Sulawesi Barat,7600000,Sulawesi Barat
+IPM_2025,Maluku,8100000,Maluku
+IPM_2025,Maluku Utara,8200000,Maluku Utara
+IPM_2025,Papua Barat,9100000,Papua Barat
+IPM_2025,Papua Barat Daya,9200000,Papua Barat Daya
+IPM_2025,Papua,9400000,Papua
+IPM_2025,Papua Selatan,9500000,Papua Selatan
+IPM_2025,Papua Tengah,9600000,Papua Tengah
+IPM_2025,Papua Pegunungan,9700000,Papua Pegunungan
+IPM_2025,Indonesia,0000000,Indonesia
+ADHB_2024,Aceh,1100000,Aceh
+ADHB_2024,Sumatera Utara,1200000,Sumatera Utara
+ADHB_2024,Sumatera Barat,1300000,Sumatera Barat
+ADHB_2024,Riau,1400000,Riau
+ADHB_2024,Jambi,1500000,Jambi
+ADHB_2024,Sumatera Selatan,1600000,Sumatera Selatan
+ADHB_2024,Bengkulu,1700000,Bengkulu
+ADHB_2024,Lampung,1800000,Lampung
+ADHB_2024,Kepulauan Bangka Belitung,1900000,Kepulauan Bangka Belitung
+ADHB_2024,Kepulauan Riau,2100000,Kepulauan Riau
+ADHB_2024,DKI Jakarta,3100000,DKI Jakarta
+ADHB_2024,Jawa Barat,3200000,Jawa Barat
+ADHB_2024,Jawa Tengah,3300000,Jawa Tengah
+ADHB_2024,DI Yogyakarta,3400000,DI Yogyakarta
+ADHB_2024,Jawa Timur,3500000,Jawa Timur
+ADHB_2024,Banten,3600000,Banten
+ADHB_2024,Bali,5100000,Bali
+ADHB_2024,Nusa Tenggara Barat,5200000,Nusa Tenggara Barat
+ADHB_2024,Nusa Tenggara Timur,5300000,Nusa Tenggara Timur
+ADHB_2024,Kalimantan Barat,6100000,Kalimantan Barat
+ADHB_2024,Kalimantan Tengah,6200000,Kalimantan Tengah
+ADHB_2024,Kalimantan Selatan,6300000,Kalimantan Selatan
+ADHB_2024,Kalimantan Timur,6400000,Kalimantan Timur
+ADHB_2024,Kalimantan Utara,6500000,Kalimantan Utara
+ADHB_2024,Sulawesi Utara,7100000,Sulawesi Utara
+ADHB_2024,Sulawesi Tengah,7200000,Sulawesi Tengah
+ADHB_2024,Sulawesi Selatan,7300000,Sulawesi Selatan
+ADHB_2024,Sulawesi Tenggara,7400000,Sulawesi Tenggara
+ADHB_2024,Gorontalo,7500000,Gorontalo
+ADHB_2024,Sulawesi Barat,7600000,Sulawesi Barat
+ADHB_2024,Maluku,8100000,Maluku
+ADHB_2024,Maluku Utara,8200000,Maluku Utara
+ADHB_2024,Papua Barat,9100000,Papua Barat
+ADHB_2024,Papua Barat Daya,9200000,Papua Barat Daya
+ADHB_2024,Papua,9400000,Papua
+ADHB_2024,Papua Selatan,9500000,Papua Selatan
+ADHB_2024,Papua Tengah,9600000,Papua Tengah
+ADHB_2024,Papua Pegunungan,9700000,Papua Pegunungan
+ADHB_2025,Aceh,1100000,Aceh
+ADHB_2025,Sumatera Utara,1200000,Sumatera Utara
+ADHB_2025,Sumatera Barat,1300000,Sumatera Barat
+ADHB_2025,Riau,1400000,Riau
+ADHB_2025,Jambi,1500000,Jambi
+ADHB_2025,Sumatera Selatan,1600000,Sumatera Selatan
+ADHB_2025,Bengkulu,1700000,Bengkulu
+ADHB_2025,Lampung,1800000,Lampung
+ADHB_2025,Kepulauan Bangka Belitung,1900000,Kepulauan Bangka Belitung
+ADHB_2025,Kepulauan Riau,2100000,Kepulauan Riau
+ADHB_2025,DKI Jakarta,3100000,DKI Jakarta
+ADHB_2025,Jawa Barat,3200000,Jawa Barat
+ADHB_2025,Jawa Tengah,3300000,Jawa Tengah
+ADHB_2025,DI Yogyakarta,3400000,DI Yogyakarta
+ADHB_2025,Jawa Timur,3500000,Jawa Timur
+ADHB_2025,Banten,3600000,Banten
+ADHB_2025,Bali,5100000,Bali
+ADHB_2025,Nusa Tenggara Barat,5200000,Nusa Tenggara Barat
+ADHB_2025,Nusa Tenggara Timur,5300000,Nusa Tenggara Timur
+ADHB_2025,Kalimantan Barat,6100000,Kalimantan Barat
+ADHB_2025,Kalimantan Tengah,6200000,Kalimantan Tengah
+ADHB_2025,Kalimantan Selatan,6300000,Kalimantan Selatan
+ADHB_2025,Kalimantan Timur,6400000,Kalimantan Timur
+ADHB_2025,Kalimantan Utara,6500000,Kalimantan Utara
+ADHB_2025,Sulawesi Utara,7100000,Sulawesi Utara
+ADHB_2025,Sulawesi Tengah,7200000,Sulawesi Tengah
+ADHB_2025,Sulawesi Selatan,7300000,Sulawesi Selatan
+ADHB_2025,Sulawesi Tenggara,7400000,Sulawesi Tenggara
+ADHB_2025,Gorontalo,7500000,Gorontalo
+ADHB_2025,Sulawesi Barat,7600000,Sulawesi Barat
+ADHB_2025,Maluku,8100000,Maluku
+ADHB_2025,Maluku Utara,8200000,Maluku Utara
+ADHB_2025,Papua Barat,9100000,Papua Barat
+ADHB_2025,Papua Barat Daya,9200000,Papua Barat Daya
+ADHB_2025,Papua,9400000,Papua
+ADHB_2025,Papua Selatan,9500000,Papua Selatan
+ADHB_2025,Papua Tengah,9600000,Papua Tengah
+ADHB_2025,Papua Pegunungan,9700000,Papua Pegunungan
+ADHK_2024,Aceh,1100000,Aceh
+ADHK_2024,Sumatera Utara,1200000,Sumatera Utara
+ADHK_2024,Sumatera Barat,1300000,Sumatera Barat
+ADHK_2024,Riau,1400000,Riau
+ADHK_2024,Jambi,1500000,Jambi
+ADHK_2024,Sumatera Selatan,1600000,Sumatera Selatan
+ADHK_2024,Bengkulu,1700000,Bengkulu
+ADHK_2024,Lampung,1800000,Lampung
+ADHK_2024,Kepulauan Bangka Belitung,1900000,Kepulauan Bangka Belitung
+ADHK_2024,Kepulauan Riau,2100000,Kepulauan Riau
+ADHK_2024,DKI Jakarta,3100000,DKI Jakarta
+ADHK_2024,Jawa Barat,3200000,Jawa Barat
+ADHK_2024,Jawa Tengah,3300000,Jawa Tengah
+ADHK_2024,DI Yogyakarta,3400000,DI Yogyakarta
+ADHK_2024,Jawa Timur,3500000,Jawa Timur
+ADHK_2024,Banten,3600000,Banten
+ADHK_2024,Bali,5100000,Bali
+ADHK_2024,Nusa Tenggara Barat,5200000,Nusa Tenggara Barat
+ADHK_2024,Nusa Tenggara Timur,5300000,Nusa Tenggara Timur
+ADHK_2024,Kalimantan Barat,6100000,Kalimantan Barat
+ADHK_2024,Kalimantan Tengah,6200000,Kalimantan Tengah
+ADHK_2024,Kalimantan Selatan,6300000,Kalimantan Selatan
+ADHK_2024,Kalimantan Timur,6400000,Kalimantan Timur
+ADHK_2024,Kalimantan Utara,6500000,Kalimantan Utara
+ADHK_2024,Sulawesi Utara,7100000,Sulawesi Utara
+ADHK_2024,Sulawesi Tengah,7200000,Sulawesi Tengah
+ADHK_2024,Sulawesi Selatan,7300000,Sulawesi Selatan
+ADHK_2024,Sulawesi Tenggara,7400000,Sulawesi Tenggara
+ADHK_2024,Gorontalo,7500000,Gorontalo
+ADHK_2024,Sulawesi Barat,7600000,Sulawesi Barat
+ADHK_2024,Maluku,8100000,Maluku
+ADHK_2024,Maluku Utara,8200000,Maluku Utara
+ADHK_2024,Papua Barat,9100000,Papua Barat
+ADHK_2024,Papua Barat Daya,9200000,Papua Barat Daya
+ADHK_2024,Papua,9400000,Papua
+ADHK_2024,Papua Selatan,9500000,Papua Selatan
+ADHK_2024,Papua Tengah,9600000,Papua Tengah
+ADHK_2024,Papua Pegunungan,9700000,Papua Pegunungan
+ADHK_2025,Aceh,1100000,Aceh
+ADHK_2025,Sumatera Utara,1200000,Sumatera Utara
+ADHK_2025,Sumatera Barat,1300000,Sumatera Barat
+ADHK_2025,Riau,1400000,Riau
+ADHK_2025,Jambi,1500000,Jambi
+ADHK_2025,Sumatera Selatan,1600000,Sumatera Selatan
+ADHK_2025,Bengkulu,1700000,Bengkulu
+ADHK_2025,Lampung,1800000,Lampung
+ADHK_2025,Kepulauan Bangka Belitung,1900000,Kepulauan Bangka Belitung
+ADHK_2025,Kepulauan Riau,2100000,Kepulauan Riau
+ADHK_2025,DKI Jakarta,3100000,DKI Jakarta
+ADHK_2025,Jawa Barat,3200000,Jawa Barat
+ADHK_2025,Jawa Tengah,3300000,Jawa Tengah
+ADHK_2025,DI Yogyakarta,3400000,DI Yogyakarta
+ADHK_2025,Jawa Timur,3500000,Jawa Timur
+ADHK_2025,Banten,3600000,Banten
+ADHK_2025,Bali,5100000,Bali
+ADHK_2025,Nusa Tenggara Barat,5200000,Nusa Tenggara Barat
+ADHK_2025,Nusa Tenggara Timur,5300000,Nusa Tenggara Timur
+ADHK_2025,Kalimantan Barat,6100000,Kalimantan Barat
+ADHK_2025,Kalimantan Tengah,6200000,Kalimantan Tengah
+ADHK_2025,Kalimantan Selatan,6300000,Kalimantan Selatan
+ADHK_2025,Kalimantan Timur,6400000,Kalimantan Timur
+ADHK_2025,Kalimantan Utara,6500000,Kalimantan Utara
+ADHK_2025,Sulawesi Utara,7100000,Sulawesi Utara
+ADHK_2025,Sulawesi Tengah,7200000,Sulawesi Tengah
+ADHK_2025,Sulawesi Selatan,7300000,Sulawesi Selatan
+ADHK_2025,Sulawesi Tenggara,7400000,Sulawesi Tenggara
+ADHK_2025,Gorontalo,7500000,Gorontalo
+ADHK_2025,Sulawesi Barat,7600000,Sulawesi Barat
+ADHK_2025,Maluku,8100000,Maluku
+ADHK_2025,Maluku Utara,8200000,Maluku Utara
+ADHK_2025,Papua Barat,9100000,Papua Barat
+ADHK_2025,Papua Barat Daya,9200000,Papua Barat Daya
+ADHK_2025,Papua,9400000,Papua
+ADHK_2025,Papua Selatan,9500000,Papua Selatan
+ADHK_2025,Papua Tengah,9600000,Papua Tengah
+ADHK_2025,Papua Pegunungan,9700000,Papua Pegunungan
+POV_COUNT_2025,Aceh,1100000,Aceh
+POV_RATE_2025,Aceh,1100000,Aceh
+POV_COUNT_2025,Sumatera Utara,1200000,Sumatera Utara
+POV_RATE_2025,Sumatera Utara,1200000,Sumatera Utara
+POV_COUNT_2025,Sumatera Barat,1300000,Sumatera Barat
+POV_RATE_2025,Sumatera Barat,1300000,Sumatera Barat
+POV_COUNT_2025,Riau,1400000,Riau
+POV_RATE_2025,Riau,1400000,Riau
+POV_COUNT_2025,Jambi,1500000,Jambi
+POV_RATE_2025,Jambi,1500000,Jambi
+POV_COUNT_2025,Sumatera Selatan,1600000,Sumatera Selatan
+POV_RATE_2025,Sumatera Selatan,1600000,Sumatera Selatan
+POV_COUNT_2025,Bengkulu,1700000,Bengkulu
+POV_RATE_2025,Bengkulu,1700000,Bengkulu
+POV_COUNT_2025,Lampung,1800000,Lampung
+POV_RATE_2025,Lampung,1800000,Lampung
+POV_COUNT_2025,Kepulauan Bangka Belitung,1900000,Kepulauan Bangka Belitung
+POV_RATE_2025,Kepulauan Bangka Belitung,1900000,Kepulauan Bangka Belitung
+POV_COUNT_2025,Kepulauan Riau,2100000,Kepulauan Riau
+POV_RATE_2025,Kepulauan Riau,2100000,Kepulauan Riau
+POV_COUNT_2025,DKI Jakarta,3100000,DKI Jakarta
+POV_RATE_2025,DKI Jakarta,3100000,DKI Jakarta
+POV_COUNT_2025,Jawa Barat,3200000,Jawa Barat
+POV_RATE_2025,Jawa Barat,3200000,Jawa Barat
+POV_COUNT_2025,Jawa Tengah,3300000,Jawa Tengah
+POV_RATE_2025,Jawa Tengah,3300000,Jawa Tengah
+POV_COUNT_2025,DI Yogyakarta,3400000,DI Yogyakarta
+POV_RATE_2025,DI Yogyakarta,3400000,DI Yogyakarta
+POV_COUNT_2025,Jawa Timur,3500000,Jawa Timur
+POV_RATE_2025,Jawa Timur,3500000,Jawa Timur
+POV_COUNT_2025,Banten,3600000,Banten
+POV_RATE_2025,Banten,3600000,Banten
+POV_COUNT_2025,Bali,5100000,Bali
+POV_RATE_2025,Bali,5100000,Bali
+POV_COUNT_2025,Nusa Tenggara Barat,5200000,Nusa Tenggara Barat
+POV_RATE_2025,Nusa Tenggara Barat,5200000,Nusa Tenggara Barat
+POV_COUNT_2025,Nusa Tenggara Timur,5300000,Nusa Tenggara Timur
+POV_RATE_2025,Nusa Tenggara Timur,5300000,Nusa Tenggara Timur
+POV_COUNT_2025,Kalimantan Barat,6100000,Kalimantan Barat
+POV_RATE_2025,Kalimantan Barat,6100000,Kalimantan Barat
+POV_COUNT_2025,Kalimantan Tengah,6200000,Kalimantan Tengah
+POV_RATE_2025,Kalimantan Tengah,6200000,Kalimantan Tengah
+POV_COUNT_2025,Kalimantan Selatan,6300000,Kalimantan Selatan
+POV_RATE_2025,Kalimantan Selatan,6300000,Kalimantan Selatan
+POV_COUNT_2025,Kalimantan Timur,6400000,Kalimantan Timur
+POV_RATE_2025,Kalimantan Timur,6400000,Kalimantan Timur
+POV_COUNT_2025,Kalimantan Utara,6500000,Kalimantan Utara
+POV_RATE_2025,Kalimantan Utara,6500000,Kalimantan Utara
+POV_COUNT_2025,Sulawesi Utara,7100000,Sulawesi Utara
+POV_RATE_2025,Sulawesi Utara,7100000,Sulawesi Utara
+POV_COUNT_2025,Sulawesi Tengah,7200000,Sulawesi Tengah
+POV_RATE_2025,Sulawesi Tengah,7200000,Sulawesi Tengah
+POV_COUNT_2025,Sulawesi Selatan,7300000,Sulawesi Selatan
+POV_RATE_2025,Sulawesi Selatan,7300000,Sulawesi Selatan
+POV_COUNT_2025,Sulawesi Tenggara,7400000,Sulawesi Tenggara
+POV_RATE_2025,Sulawesi Tenggara,7400000,Sulawesi Tenggara
+POV_COUNT_2025,Gorontalo,7500000,Gorontalo
+POV_RATE_2025,Gorontalo,7500000,Gorontalo
+POV_COUNT_2025,Sulawesi Barat,7600000,Sulawesi Barat
+POV_RATE_2025,Sulawesi Barat,7600000,Sulawesi Barat
+POV_COUNT_2025,Maluku,8100000,Maluku
+POV_RATE_2025,Maluku,8100000,Maluku
+POV_COUNT_2025,Maluku Utara,8200000,Maluku Utara
+POV_RATE_2025,Maluku Utara,8200000,Maluku Utara
+POV_COUNT_2025,Papua Barat,9100000,Papua Barat
+POV_RATE_2025,Papua Barat,9100000,Papua Barat
+POV_COUNT_2025,Papua Barat Daya,9200000,Papua Barat Daya
+POV_RATE_2025,Papua Barat Daya,9200000,Papua Barat Daya
+POV_COUNT_2025,Papua,9400000,Papua
+POV_RATE_2025,Papua,9400000,Papua
+POV_COUNT_2025,Papua Selatan,9500000,Papua Selatan
+POV_RATE_2025,Papua Selatan,9500000,Papua Selatan
+POV_COUNT_2025,Papua Tengah,9600000,Papua Tengah
+POV_RATE_2025,Papua Tengah,9600000,Papua Tengah
+POV_COUNT_2025,Papua Pegunungan,9700000,Papua Pegunungan
+POV_RATE_2025,Papua Pegunungan,9700000,Papua Pegunungan
+POV_COUNT_2025,Indonesia,0000000,Indonesia
+POV_RATE_2025,Indonesia,0000000,Indonesia
+TPT_202511,Aceh,1100000,Aceh
+TPT_202511,Sumatera Utara,1200000,Sumatera Utara
+TPT_202511,Sumatera Barat,1300000,Sumatera Barat
+TPT_202511,Riau,1400000,Riau
+TPT_202511,Jambi,1500000,Jambi
+TPT_202511,Sumatera Selatan,1600000,Sumatera Selatan
+TPT_202511,Bengkulu,1700000,Bengkulu
+TPT_202511,Lampung,1800000,Lampung
+TPT_202511,Kepulauan Bangka Belitung,1900000,Kepulauan Bangka Belitung
+TPT_202511,Kepulauan Riau,2100000,Kepulauan Riau
+TPT_202511,DKI Jakarta,3100000,DKI Jakarta
+TPT_202511,Jawa Barat,3200000,Jawa Barat
+TPT_202511,Jawa Tengah,3300000,Jawa Tengah
+TPT_202511,D.I. Yogyakarta,3400000,DI Yogyakarta
+TPT_202511,Jawa Timur,3500000,Jawa Timur
+TPT_202511,Banten,3600000,Banten
+TPT_202511,Bali,5100000,Bali
+TPT_202511,Nusa Tenggara Barat,5200000,Nusa Tenggara Barat
+TPT_202511,Nusa Tenggara Timur,5300000,Nusa Tenggara Timur
+TPT_202511,Kalimantan Barat,6100000,Kalimantan Barat
+TPT_202511,Kalimantan Tengah,6200000,Kalimantan Tengah
+TPT_202511,Kalimantan Selatan,6300000,Kalimantan Selatan
+TPT_202511,Kalimantan Timur,6400000,Kalimantan Timur
+TPT_202511,Kalimantan Utara,6500000,Kalimantan Utara
+TPT_202511,Sulawesi Utara,7100000,Sulawesi Utara
+TPT_202511,Sulawesi Tengah,7200000,Sulawesi Tengah
+TPT_202511,Sulawesi Selatan,7300000,Sulawesi Selatan
+TPT_202511,Sulawesi Tenggara,7400000,Sulawesi Tenggara
+TPT_202511,Gorontalo,7500000,Gorontalo
+TPT_202511,Sulawesi Barat,7600000,Sulawesi Barat
+TPT_202511,Maluku,8100000,Maluku
+TPT_202511,Maluku Utara,8200000,Maluku Utara
+TPT_202511,Papua Barat,9100000,Papua Barat
+TPT_202511,Papua Barat Daya,9200000,Papua Barat Daya
+TPT_202511,Papua,9400000,Papua
+TPT_202511,Papua Selatan,9500000,Papua Selatan
+TPT_202511,Papua Tengah,9600000,Papua Tengah
+TPT_202511,Papua Pegunungan,9700000,Papua Pegunungan
+TPT_202511,Indonesia,0000000,Indonesia

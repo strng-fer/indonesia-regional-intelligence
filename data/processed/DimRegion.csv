@@ -1,0 +1,40 @@
+region_code,region_name,region_level,first_year,last_year
+1100000,Aceh,Province,2024,2025
+1200000,Sumatera Utara,Province,2024,2025
+1300000,Sumatera Barat,Province,2024,2025
+1400000,Riau,Province,2024,2025
+1500000,Jambi,Province,2024,2025
+1600000,Sumatera Selatan,Province,2024,2025
+1700000,Bengkulu,Province,2024,2025
+1800000,Lampung,Province,2024,2025
+1900000,Kepulauan Bangka Belitung,Province,2024,2025
+2100000,Kepulauan Riau,Province,2024,2025
+3100000,DKI Jakarta,Province,2024,2025
+3200000,Jawa Barat,Province,2024,2025
+3300000,Jawa Tengah,Province,2024,2025
+3400000,DI Yogyakarta,Province,2024,2025
+3500000,Jawa Timur,Province,2024,2025
+3600000,Banten,Province,2024,2025
+5100000,Bali,Province,2024,2025
+5200000,Nusa Tenggara Barat,Province,2024,2025
+5300000,Nusa Tenggara Timur,Province,2024,2025
+6100000,Kalimantan Barat,Province,2024,2025
+6200000,Kalimantan Tengah,Province,2024,2025
+6300000,Kalimantan Selatan,Province,2024,2025
+6400000,Kalimantan Timur,Province,2024,2025
+6500000,Kalimantan Utara,Province,2024,2025
+7100000,Sulawesi Utara,Province,2024,2025
+7200000,Sulawesi Tengah,Province,2024,2025
+7300000,Sulawesi Selatan,Province,2024,2025
+7400000,Sulawesi Tenggara,Province,2024,2025
+7500000,Gorontalo,Province,2024,2025
+7600000,Sulawesi Barat,Province,2024,2025
+8100000,Maluku,Province,2024,2025
+8200000,Maluku Utara,Province,2024,2025
+9100000,Papua Barat,Province,2024,2025
+9200000,Papua Barat Daya,Province,2024,2025
+9400000,Papua,Province,2024,2025
+9500000,Papua Selatan,Province,2024,2025
+9600000,Papua Tengah,Province,2024,2025
+9700000,Papua Pegunungan,Province,2024,2025
+0000000,Indonesia,National,2024,2025

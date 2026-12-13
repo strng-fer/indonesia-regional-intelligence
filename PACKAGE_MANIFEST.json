@@ -1,0 +1,837 @@
+{
+  "project": "Indonesia Regional Economic & Social Intelligence",
+  "version": "1.1",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 66,
+      "sha256": "06b1884602dc27e778c05ddbb37ce60c02a385a9e591fb350a3554b49e098d19"
+    },
+    {
+      "path": "agents/00_orchestrator.md",
+      "bytes": 1434,
+      "sha256": "ed06d53647832beaf5d4e61c382f547dbbd3f44fd54ec95cbd8d296b91d53436"
+    },
+    {
+      "path": "agents/01_bps_data_researcher.md",
+      "bytes": 1725,
+      "sha256": "15883317ce5eed5a96ebf1a7d64d9ad6f9b3d2188861f3907ecce9a9afea0eb1"
+    },
+    {
+      "path": "agents/02_data_engineer.md",
+      "bytes": 1715,
+      "sha256": "b5f00070daaa8f72d0fc806fc9529f30cc1e75a3e9caa61f619364e2181cc513"
+    },
+    {
+      "path": "agents/03_data_quality_analyst.md",
+      "bytes": 1517,
+      "sha256": "d736aa4bdfc7084f2e964eac1de64b50b4bc9b44c57ab26ec8a9f89b668e7888"
+    },
+    {
+      "path": "agents/04_data_analyst.md",
+      "bytes": 1682,
+      "sha256": "d3cc61a1960c6f123f4f6e42ad65eb60dc2770edd7602dd91b080a0ad8e46c40"
+    },
+    {
+      "path": "agents/05_power_bi_developer.md",
+      "bytes": 1832,
+      "sha256": "5a16b6efc4fcbb54d698407033e054480201859afca232e99b6e859d74f22017"
+    },
+    {
+      "path": "agents/06_qa_documentation.md",
+      "bytes": 1177,
+      "sha256": "35f62948ea44e5aa87a23747733acb9f2d15a7625fba677d8065743ee8079dd9"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 4322,
+      "sha256": "36e23297523d4f4c632b606e9ce1f6e74d60120149c956d25c682ee566d203e1"
+    },
+    {
+      "path": "data/processed/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/processed/DimRegion.csv",
+      "bytes": 1632,
+      "sha256": "2d2e23be79c91497c63a2494b08e15d29c248a16ef61529ed0765dacd9834759"
+    },
+    {
+      "path": "data/processed/DimSource.csv",
+      "bytes": 4144,
+      "sha256": "f5740a0e55dd9a338391ddd20a2758712a858f036ebd674de64d8c558e546403"
+    },
+    {
+      "path": "data/processed/DimYear.csv",
+      "bytes": 15,
+      "sha256": "604c4986ee37c16c946339503da1679f28bb2683f51fd69c3aff516ede400fbd"
+    },
+    {
+      "path": "data/processed/FactHDI.csv",
+      "bytes": 4929,
+      "sha256": "ff0d88d5bdbe6847f9cd7f008f71015fd125c8cf467c4fe52fc60dcf76e8dcbd"
+    },
+    {
+      "path": "data/processed/FactPDRB.csv",
+      "bytes": 15352,
+      "sha256": "99c87940d79e9f9e9f1c4cac5fc55b5aa9ae67336208c4621a65f2b287a71c30"
+    },
+    {
+      "path": "data/processed/FactPoverty.csv",
+      "bytes": 9639,
+      "sha256": "dc282fed2300ccfdab992caef46456aa3dd860a073705469742f396b551d92d4"
+    },
+    {
+      "path": "data/processed/FactUnemployment.csv",
+      "bytes": 10813,
+      "sha256": "27c3ad49fb034ed432a60b3692644679f1da61a6782ad5cc4ee08f1cd26e59a7"
+    },
+    {
+      "path": "data/raw/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/raw/ipm/ipm_provinsi_2024_20261213T032240Z.html",
+      "bytes": 123204,
+      "sha256": "8efff870f825a021f79c1ac274029cc5bf49737c3dff13203d1ec5b1622f02bf"
+    },
+    {
+      "path": "data/raw/ipm/ipm_provinsi_2025_20261213T032239Z.html",
+      "bytes": 123204,
+      "sha256": "0d76526b3ffdfc88174fa0c84bee7d1f2d810abf404bc4eb5eb6922007b02339"
+    },
+    {
+      "path": "data/raw/pdrb/0.html",
+      "bytes": 125903,
+      "sha256": "73b819f100db21592dc5c2ee01c4c76a6dd3dd7f3d4e6362fefab65282a8fcb5"
+    },
+    {
+      "path": "data/raw/pdrb/2.html",
+      "bytes": 121211,
+      "sha256": "3f18017b88273bb6893437548777b746740390ba3dabec87853060205fa269a0"
+    },
+    {
+      "path": "data/raw/pdrb/4.html",
+      "bytes": 121321,
+      "sha256": "d0f366dd98b3db46b301173de0516fe989c8ae5c67482233888e423de67097bc"
+    },
+    {
+      "path": "data/raw/pdrb_series/0.html",
+      "bytes": 125941,
+      "sha256": "f432fa6be4c4fb913a20bc00570d7bd3b9cef5ff2d285860a1dcc04b6480da72"
+    },
+    {
+      "path": "data/raw/pdrb_series/1.html",
+      "bytes": 126001,
+      "sha256": "07e1e859d14d8104db039c4dd3daf7bbfa8f4b123746a1000d81b0433d1f6c1a"
+    },
+    {
+      "path": "data/raw/pdrb_series/2.html",
+      "bytes": 125864,
+      "sha256": "ce8d5287aad67c2e34b061e533613dd378042b8a8d4275a35c8c8c651f11bb02"
+    },
+    {
+      "path": "data/raw/poverty/BPS_BRS_2536_2025-09.pdf",
+      "bytes": 2757859,
+      "sha256": "a058a43eaea42ab0cafd4c4d0ef8a97d869209fbc30c7397c02eb7bbba96e6f0"
+    },
+    {
+      "path": "data/raw/tpt/bps-brs-202511.pdf",
+      "bytes": 3146666,
+      "sha256": "8af97b3b74e2578a558b00046f9c48e51ccd46b655deaf4d20da24de32a617db"
+    },
+    {
+      "path": "data/staging/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/ACCEPTANCE_CHECKLIST.md",
+      "bytes": 2442,
+      "sha256": "a70542f6f404a7bfe3322e70ad9b0f6a797d1bfe8cc5975f8fd9f54e2ce2107e"
+    },
+    {
+      "path": "docs/analytical_framework.md",
+      "bytes": 3611,
+      "sha256": "6dbe744d07265d24be02d485f55bb3ddbc2a5375d3c66047b1e40e54f7a400ee"
+    },
+    {
+      "path": "docs/BLUEPRINT.md",
+      "bytes": 7853,
+      "sha256": "6ee5d308e7fb3b73eb6899693be97e25ed53ba53628d6fa9374f9ceb52c4a394"
+    },
+    {
+      "path": "docs/dashboard_narratives.md",
+      "bytes": 2371,
+      "sha256": "9dc202077b72298c10608be2d60da25c25ac1d281b259d6af0883dfff9c2e905"
+    },
+    {
+      "path": "docs/data_availability_matrix.csv",
+      "bytes": 5100,
+      "sha256": "327b66c7842371cb6ff69d5cb47723039dc7d24f4b0c9e0cc39bed5b845c26a6"
+    },
+    {
+      "path": "docs/data_availability_matrix_template.csv",
+      "bytes": 260,
+      "sha256": "556ff694868fd1aa9571a2db81f6f546c8ead2e0f67b60a12004373fcbddf558"
+    },
+    {
+      "path": "docs/data_dictionary.md",
+      "bytes": 1802,
+      "sha256": "63eb2792650feeb113a9e798245cd17ee74957d682cc8989255454bd4dd0abe2"
+    },
+    {
+      "path": "docs/data_download_log.md",
+      "bytes": 4813,
+      "sha256": "7f6afc18b446024a57625db449bdbcf4828fc7e11f3a435c2579851b6f5a9778"
+    },
+    {
+      "path": "docs/data_inventory.csv",
+      "bytes": 5410,
+      "sha256": "08af3599b0f4a7faf678ccd1f11ca88776ee243a7b89660362a332995e23a004"
+    },
+    {
+      "path": "docs/data_quality_report.md",
+      "bytes": 1481,
+      "sha256": "767a1c07d446e53866534c288e324c1c3679fce96e73a8a89b58c7c021b14c60"
+    },
+    {
+      "path": "docs/DATA_SOURCES.md",
+      "bytes": 5295,
+      "sha256": "f306258fe1701fb7ddb91531d990c8ebbbbe224e353e70a5eb803afe7becf188"
+    },
+    {
+      "path": "docs/DAX_CATALOG.md",
+      "bytes": 7897,
+      "sha256": "2999ef0bb243e05ee5c7d83ee7cc420a291b6b487ac1c14dd6dbf3a54e7c39d4"
+    },
+    {
+      "path": "docs/dax_requirements.md",
+      "bytes": 812,
+      "sha256": "7401f95c9dc897ca53aa36a883d404e0aa61e93f2841dd034417e98248fcaaf8"
+    },
+    {
+      "path": "docs/decision_log.md",
+      "bytes": 1838,
+      "sha256": "999041c2bb32788978773aa97f70ab9e3c1b5699ba0176f2d6243fe7b80f4482"
+    },
+    {
+      "path": "docs/dependency_map.md",
+      "bytes": 582,
+      "sha256": "38f70daeea98ef6f764d92187f8cf82c2dd0c28418758ab10537d34e96e9d5a7"
+    },
+    {
+      "path": "docs/EXECUTION_PLAN.md",
+      "bytes": 4978,
+      "sha256": "1bc87056889c0c7d7bffa5efd3fa033c235983dd2a618f5fe3b92870c697c338"
+    },
+    {
+      "path": "docs/final_acceptance_report.md",
+      "bytes": 652,
+      "sha256": "2b754606716fe1ceb933cafa38a265dd786b6968666c56c4ed0daa4627d9e95d"
+    },
+    {
+      "path": "docs/final_qa_report.md",
+      "bytes": 2292,
+      "sha256": "58fefddfd9fde67fc316bd864386ceadcb0e3af86057d64336c284574bb46c2a"
+    },
+    {
+      "path": "docs/geographic_crosswalk.csv",
+      "bytes": 15904,
+      "sha256": "cbb7f1b71f173a4e8aecfaa1b24d1737b06f3230f336485c5cb60bfed87bf8dd"
+    },
+    {
+      "path": "docs/known_limitations.md",
+      "bytes": 1875,
+      "sha256": "0c37d133db59c300d2a2c5bfe451a192aa5383548bc29587de83b109d44ae799"
+    },
+    {
+      "path": "docs/kpi_catalog.csv",
+      "bytes": 1889,
+      "sha256": "a2e71ecb25ba16ae431d3fddaef36af74fca9f09e9839dc38527976857201bed"
+    },
+    {
+      "path": "docs/kpi_catalog_template.csv",
+      "bytes": 131,
+      "sha256": "2b99e35f5ba12b4b6b4b6562c2016feba8ffa80776c5cea536de6c2299cb8e14"
+    },
+    {
+      "path": "docs/methodology_notes.md",
+      "bytes": 2047,
+      "sha256": "3bf744c7581e8c85a248c38a8ea41062112beacfb0794433e3b9b067958a1606"
+    },
+    {
+      "path": "docs/power_query.md",
+      "bytes": 1085,
+      "sha256": "3ea51a43f5599daba33328571cfa1d09c580ffe90ac8161d69810890d840b66b"
+    },
+    {
+      "path": "docs/PRD.md",
+      "bytes": 9311,
+      "sha256": "283814a8a5d179e0842a859283223dea349a0ebdeef3b0b06a10f1f2ab5fbd67"
+    },
+    {
+      "path": "docs/project_status.md",
+      "bytes": 913,
+      "sha256": "36dd73d4412b6e62215a9e26cd49da07209f71e6574ac124679a3c343a1f47fe"
+    },
+    {
+      "path": "docs/qa_test_results.csv",
+      "bytes": 1906,
+      "sha256": "de205627f558f9c88b90915dfd404c1560d9ebc69c09ab7cb8fe0a58322f5623"
+    },
+    {
+      "path": "docs/refresh_handover.md",
+      "bytes": 2732,
+      "sha256": "4acba4ebb1061abf0a2327b557acd1aac569177d07aea686e2b5215ef8519323"
+    },
+    {
+      "path": "docs/regional_insights.md",
+      "bytes": 4025,
+      "sha256": "b244a5af6fe1d8167d537129c1910292764c08a354ad4b92b70c9ef10d7da07b"
+    },
+    {
+      "path": "docs/research/ipm.md",
+      "bytes": 4114,
+      "sha256": "b4efeb708de8ef1fde9dccbeda70b26e498ac6ec18f08ec2596b465c16abb311"
+    },
+    {
+      "path": "docs/research/pdrb.md",
+      "bytes": 1139,
+      "sha256": "bf2102181213a309d0e1d102e331f503161e04ba667eca67b7d487f735bc3105"
+    },
+    {
+      "path": "docs/research/poverty.md",
+      "bytes": 4150,
+      "sha256": "a33418172d43b69787ae6017bd7af3bbb92c8ca7e16a5ea695fc602fac51088a"
+    },
+    {
+      "path": "docs/research/tpt.md",
+      "bytes": 6352,
+      "sha256": "c2c653762975997e034ceacdeda492c06f16ffdc98f96cd7ebe760234d23f96e"
+    },
+    {
+      "path": "docs/source_registry.csv",
+      "bytes": 7967,
+      "sha256": "3a04c52aa7485fb519b65ac67a622779a7c67236012a01ff22b4fb905099b361"
+    },
+    {
+      "path": "docs/source_registry_template.csv",
+      "bytes": 268,
+      "sha256": "5dc703aaada898760a54ec76b4ebc5e26d3553973a46e27538667c2486c4cee3"
+    },
+    {
+      "path": "docs/task_registry.md",
+      "bytes": 1001,
+      "sha256": "86a113dea4fd76d4f522fbef2182ecf72ceb1354af04bdeba2fef3b2284df7e5"
+    },
+    {
+      "path": "docs/task_registry_template.csv",
+      "bytes": 95,
+      "sha256": "e902213648e048dbb7034c3ff0aded28b4d3cffa912870bc5395ef7923c84890"
+    },
+    {
+      "path": "logs/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/coverage.csv",
+      "bytes": 23274,
+      "sha256": "c418abd542a7d4ff06a5ec72359891e921be904b090e049e8686f4368101d1dd"
+    },
+    {
+      "path": "logs/duplicate_report.csv",
+      "bytes": 16,
+      "sha256": "9aba99f8b08d295366c37b7ab01b0cb08385bd5da8ec977292b005acc657aa1c"
+    },
+    {
+      "path": "logs/missing_data_report.csv",
+      "bytes": 57,
+      "sha256": "04a8b1ac32c1d463fdd3aa987a2f40d6d433d3e84df4c6872de62e99329dd9e0"
+    },
+    {
+      "path": "logs/reconciliation_report.csv",
+      "bytes": 650,
+      "sha256": "86b49e0e83a2976dc0ce184d340ee8e8f4f0c78198f7f0df29fd523a6cb391cc"
+    },
+    {
+      "path": "logs/runs.jsonl",
+      "bytes": 241,
+      "sha256": "b37bb043da8042d3704326883845cb18399df06b4f00a481a9b37485c91f88f8"
+    },
+    {
+      "path": "logs/schema_results.txt",
+      "bytes": 69,
+      "sha256": "dd3d4726f5ff323f99355092f0ef8dc334635e5f110d53b4c8b9c8d7ea6620bc"
+    },
+    {
+      "path": "logs/test_results.txt",
+      "bytes": 1988,
+      "sha256": "a07377dfc5ad01164e20ce819cbb87690b963b32e40541267259fe61760e73ce"
+    },
+    {
+      "path": "logs/validation_results.csv",
+      "bytes": 2672,
+      "sha256": "4bd655470d75bd4746b4e2dfb59bd0ed6b810de01934b72e5e1c6f27438ae255"
+    },
+    {
+      "path": "powerbi/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "powerbi/Indonesia_Regional_Intelligence.pbix",
+      "bytes": 140839,
+      "sha256": "d64adf9a7040896137f3b76dac613df8094873ccccaef71aa663e4ef539519fe"
+    },
+    {
+      "path": "powerbi/IRI.pbip",
+      "bytes": 177,
+      "sha256": "1c17db82e29dd8f325bccac77e84ebb95dbb8adb848de32c77fda6b1c0d4de90"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/549207fb43e43e5f6fcc/page.json",
+      "bytes": 2209,
+      "sha256": "bda9d4f12e9b1c8d91cb787e2351571be6eb1b1623e7bd139305267b8a43bb63"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/549207fb43e43e5f6fcc/visuals/661a7ec48f8f3a9c15dd/visual.json",
+      "bytes": 1830,
+      "sha256": "71c8c699df13af24e348c4e51097e78939cf288bc44457a079e4c621350bead0"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/549207fb43e43e5f6fcc/visuals/687c757b905b163865a8/visual.json",
+      "bytes": 2227,
+      "sha256": "8869cb044c98352e67fefa1fb685661f157f31edf767125200b7076d22686c75"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/549207fb43e43e5f6fcc/visuals/834efce1e04b4f99ef22/visual.json",
+      "bytes": 3767,
+      "sha256": "978cc9a3a63dfecf8cd13fda3dc964bed6256f57b9e078f5721641c12fbfcc17"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/549207fb43e43e5f6fcc/visuals/936d2fd2cbbde6eff8fd/visual.json",
+      "bytes": 4183,
+      "sha256": "929f45873da86cf75b76ce77c03db1e97e6a29ce3e0dc492f8d187228fa0cc29"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/549207fb43e43e5f6fcc/visuals/b12181f6fc596cc114fb/visual.json",
+      "bytes": 1733,
+      "sha256": "5edf9310cca8c098f1387f6115c35e13212c15e0187a36b237c8fc915107a6de"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/549207fb43e43e5f6fcc/visuals/d545faf852a0ab801320/visual.json",
+      "bytes": 4292,
+      "sha256": "d53be731d7773120dbf73ffcaf4a99efe0a81de6d36db0a57b8fe215bcbbbcd4"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/6ec9719a6b88dc0c8543/page.json",
+      "bytes": 771,
+      "sha256": "82868229984bb9a6ea2ccd27836d3a886809b1ea471d6cb9367a898be4b8db67"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/6ec9719a6b88dc0c8543/visuals/25b359172d8532104fac/visual.json",
+      "bytes": 7418,
+      "sha256": "9ba49a0fe3261b42b959e7648e2d0a8bfae4be7a87ed20aa98113e2ae92d6ac5"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/6ec9719a6b88dc0c8543/visuals/657eace8cab7dc52ad81/visual.json",
+      "bytes": 2226,
+      "sha256": "7efa15ffa602af71e73da7d6ee80c9f5daab9a62c3ba4ad076f8b9e0ccdc1625"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/6ec9719a6b88dc0c8543/visuals/a97b801458af906a9085/visual.json",
+      "bytes": 4516,
+      "sha256": "1322cf6087d4ef4405070c0457d3887c209086bdb9ff3b65f5501d150b1d0d21"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/6ec9719a6b88dc0c8543/visuals/bc2e1b36cc430d00c7f2/visual.json",
+      "bytes": 2241,
+      "sha256": "c713e1194c8ff6a36cd3f06033b2bc65c5a94791dffc2cfc1adc39fe39a6068e"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/6ec9719a6b88dc0c8543/visuals/c4ad0d75c85cc1b0dcd0/visual.json",
+      "bytes": 7020,
+      "sha256": "68feabd339380444b364b83cb8611e1c5b164e3cc616499a659d595a337f5565"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/6ec9719a6b88dc0c8543/visuals/cb92ab37a9878ed6a984/visual.json",
+      "bytes": 1729,
+      "sha256": "801cbab2ac6648fcd723b0a033da5c0423c35bc6d6e95583f85b9dd77a9b6250"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/6ec9719a6b88dc0c8543/visuals/cbda3cbb3cb89cdefcda/visual.json",
+      "bytes": 1768,
+      "sha256": "38d4ef2139136c53bec6970bbffe3a2e4ecbe54b27bb33dac46e3a6e6637a25e"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/6ec9719a6b88dc0c8543/visuals/e670911203b59924bbbf/visual.json",
+      "bytes": 2242,
+      "sha256": "1df760420a02c9a5405bface28e6d38d7f8c016d8c694776365b87e146d0acfa"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/6ec9719a6b88dc0c8543/visuals/f134c6c41472440c5659/visual.json",
+      "bytes": 1815,
+      "sha256": "a70f30cfe940282bddc7a864c6ad2c6b6c3a996c4942bcb7734f30478f74fec7"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/8240fbccf92a84d3f469/page.json",
+      "bytes": 2205,
+      "sha256": "0cc1c017eeace5f4f04d89ca14a58721e206341505d97338e37b07e97678bd66"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/8240fbccf92a84d3f469/visuals/0359950661824b653ab4/visual.json",
+      "bytes": 1733,
+      "sha256": "77d2e567e5b7f0cdd44022d95b33ad039898036c9316bbe2a51cdcec32a829e7"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/8240fbccf92a84d3f469/visuals/4af578145b618d5fbdbc/visual.json",
+      "bytes": 1814,
+      "sha256": "f3fb49904a3268475698722702fbb41470aa84fe586558fb8e1a7e10c8639af1"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/8240fbccf92a84d3f469/visuals/7438ce3df26ead794f44/visual.json",
+      "bytes": 6950,
+      "sha256": "1cacb7c2464f7489702defcc6b37bd75169791252f289353a8d466db2ce3b001"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/8240fbccf92a84d3f469/visuals/aae5f6dab38b85df5c4d/visual.json",
+      "bytes": 2238,
+      "sha256": "c297558871a5ed00b9d58b8ff100756541636f330ceee2eb99e1afd7385aa745"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/8240fbccf92a84d3f469/visuals/fd1ca0c53c3d8b039c33/visual.json",
+      "bytes": 5053,
+      "sha256": "8e167815d0503bf49f87f59251574cb074682516ad43a0f59f3c63df7b25ef6f"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/8240fbccf92a84d3f469/visuals/ff5165f4960dcc11474c/visual.json",
+      "bytes": 2226,
+      "sha256": "aad8a539cf0572f4a2ed95a7b076cd5392281a3d6edc8db510fa1e07a857d696"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/d28feba121632b766174/page.json",
+      "bytes": 1723,
+      "sha256": "790275ece561f7eda0dffcbb503e37443e0c46eaedc9e535079a7f0bce6f484f"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/d28feba121632b766174/visuals/088732cbf49e644bac72/visual.json",
+      "bytes": 3779,
+      "sha256": "bc46af318b41ff62f028d33e4340699bf93f3fcaec444502ca43d38b15b670ea"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/d28feba121632b766174/visuals/10739ea5c2cf049a93a6/visual.json",
+      "bytes": 2227,
+      "sha256": "86a148a8b6b86bdcdc63bc4e444092b2f5d4a1e65406f99c342f59aca52421fe"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/d28feba121632b766174/visuals/1c1c0f561b536a7463b8/visual.json",
+      "bytes": 3747,
+      "sha256": "5e477432d4c34280eaf1adf40136f3cf4b239c342cf362d9f9bae589f2de4ecf"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/d28feba121632b766174/visuals/2c1ce93dbdd8cb708480/visual.json",
+      "bytes": 2521,
+      "sha256": "ddd63e728eb27c1bcf0c083bf43cc924c64771292ff79d04db518c018774129b"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/d28feba121632b766174/visuals/49e0027629dc54930eed/visual.json",
+      "bytes": 3797,
+      "sha256": "4d2ec50dc6c21c0d62c213f505dab91da395ed0a0a38e7abe1b09ba63e0e0e53"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/d28feba121632b766174/visuals/64300be94945700b7523/visual.json",
+      "bytes": 1797,
+      "sha256": "9cc626d4dda61c89f94ad7db08ed5bc1e962b3c963a5fb0405bffc3db9fdfa62"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/d28feba121632b766174/visuals/77f34e99fc47c37d09f9/visual.json",
+      "bytes": 5015,
+      "sha256": "2539cde3f4007d541e0f57155ada35703649074b554bc6539ec2a107ba6e450f"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/d28feba121632b766174/visuals/8c4eb109de1e7283e3ee/visual.json",
+      "bytes": 3826,
+      "sha256": "86502ad76f0de8629b1c5c0381e5f3d0a30753deac3f0f6de7e782bfb3abc47b"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/d28feba121632b766174/visuals/9f3f9cb26848d75c3da5/visual.json",
+      "bytes": 1745,
+      "sha256": "5f0e3d891a4de1ae3210ccab28f8fee762987c3eb8ee87c2046efcb41150e174"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/d28feba121632b766174/visuals/cf155ae26be0004e24c2/visual.json",
+      "bytes": 5087,
+      "sha256": "62c7574b55f93a87dd40c6fd08d7328a2b776a8c8ceb061bd78568d4d5ebc662"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/e5d6983204a8e1274756/page.json",
+      "bytes": 2210,
+      "sha256": "77a11289927eb71cb0e62e424bf2475bdac2f3f99ca342814356671d16972010"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/e5d6983204a8e1274756/visuals/6a50531ddc004e950da0/visual.json",
+      "bytes": 2226,
+      "sha256": "38f778d1091cdbe4d414109ad966ee1c0e88c772dab001826010318ff564b45e"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/e5d6983204a8e1274756/visuals/75525637771bafbe85a4/visual.json",
+      "bytes": 7543,
+      "sha256": "81ef4325d40ad456d7839217f1a6343a10a5cc427be3c4a24fa9ba1e6da4026c"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/e5d6983204a8e1274756/visuals/8bfdb9b3381a55829472/visual.json",
+      "bytes": 1820,
+      "sha256": "5111c9be617c2bc84b8a9ad8b43192a637a30dcdc73e3d22a76f0b0f57d1c1bf"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/e5d6983204a8e1274756/visuals/8c09ec3bc1c4ea64d500/visual.json",
+      "bytes": 2220,
+      "sha256": "6bdeff8b29368df9b384bf7a8594e5f837ea5b941912edebdb7f998f85d663cd"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/e5d6983204a8e1274756/visuals/ae972e143c3e2e3a0ab0/visual.json",
+      "bytes": 5054,
+      "sha256": "806ecedcc01b8f5f082582e2c346594b52d5fecce72eca9750ce1f4ed2e8c124"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/e5d6983204a8e1274756/visuals/b7abc76165557622a066/visual.json",
+      "bytes": 1736,
+      "sha256": "39678c67570b4f9fad38b4ef6d5db50d0444ea57344d695eb2f492cba6a64c8e"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/ff648afc53efc439beb5/page.json",
+      "bytes": 771,
+      "sha256": "ac29638ff716da67f0204cd56077d18e5e07722bb4ec1ef13ca37172f2ef8fcd"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/ff648afc53efc439beb5/visuals/56fadd67a1f7b6b00863/visual.json",
+      "bytes": 2677,
+      "sha256": "0a98fe7fc8d7ad225a7cc47f98eb6c7826651cda1d53be2daa860ec731a5c88a"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/ff648afc53efc439beb5/visuals/595259ee0572222e844e/visual.json",
+      "bytes": 3755,
+      "sha256": "db1b00e76d5b2f5cb9d993f7305c1c765de50a623782c08ea5d9404468903dcc"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/ff648afc53efc439beb5/visuals/86887d142f6758b810a5/visual.json",
+      "bytes": 1725,
+      "sha256": "e93d1e8cdc5dba450ea2c0c46cb37acc7a9605742a78b18250c9137430d82dfe"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/ff648afc53efc439beb5/visuals/96beb115481e1d5af77c/visual.json",
+      "bytes": 1819,
+      "sha256": "d478fce43701993123b4fd6ab27a342611a009657e93c4749d4a4d2ac3b34198"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/ff648afc53efc439beb5/visuals/a6e03f4c2187669dfd83/visual.json",
+      "bytes": 2308,
+      "sha256": "884d9f53abdaacf1b1867877b09c5b04607ebaba30c49619b53bfcdf39b32693"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/ff648afc53efc439beb5/visuals/e78f3f98f426057d2e87/visual.json",
+      "bytes": 5966,
+      "sha256": "922daa4ac2397bf210a7944dac836eb037e9e21172e7912a2ef2c060d7ae18f4"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/pages/pages.json",
+      "bytes": 371,
+      "sha256": "86772fdffbfae3cbebacf93bd4bb80a31042bad310b6962db7cdceb4c26ba5fa"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/report.json",
+      "bytes": 181,
+      "sha256": "88e7ae7e56c6da6fc05a72849dd45d40e516eb605d3abc778c609201d5df1702"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition/version.json",
+      "bytes": 154,
+      "sha256": "79141fb0e4ed866953772344c3fc65ec1e5a10beac56fedbad151518396dccfb"
+    },
+    {
+      "path": "powerbi/IRI.Report/definition.pbir",
+      "bytes": 119,
+      "sha256": "a726e2fb083ead5d8368c0768a7d0a4e838d9f936496ebfcc40ffc4e4bd61acd"
+    },
+    {
+      "path": "powerbi/IRI.SemanticModel/definition.pbism",
+      "bytes": 45,
+      "sha256": "456edc7f56f15ac1668f54e00923278a22f79f2cd1190377a97d310a3818b659"
+    },
+    {
+      "path": "powerbi/IRI.SemanticModel/model.bim",
+      "bytes": 94904,
+      "sha256": "200c871a3dc03d46bfd234fc8f2bb58715538bd89e896662c79efe5dc63acd34"
+    },
+    {
+      "path": "powerbi/screenshots/01-ringkasan.jpeg",
+      "bytes": 138549,
+      "sha256": "5803800a43b251425d73d95720a2af1a8cd90230e109e76d459bdb0f8f8df5af"
+    },
+    {
+      "path": "powerbi/screenshots/02-ekonomi.jpeg",
+      "bytes": 162050,
+      "sha256": "b00fdcaa83888015721fcceddb4f4d17dad30797c85822fbb95aaa9d0d191d5d"
+    },
+    {
+      "path": "powerbi/screenshots/03-sosial.jpeg",
+      "bytes": 146529,
+      "sha256": "52576f872035603f69605e6a9258049754e7b2f5ca37d800a07d1d064ee70d9e"
+    },
+    {
+      "path": "powerbi/screenshots/04-perbandingan.jpeg",
+      "bytes": 158280,
+      "sha256": "67d8cc9f9ad7a15d33313fafea477e131610a2971ac38c799299cd68748fd5a6"
+    },
+    {
+      "path": "powerbi/screenshots/05-keterkaitan.jpeg",
+      "bytes": 109087,
+      "sha256": "df3bb73a25712c57627134fac010c28e8d61c632e5f1314e7ca39b035e66f986"
+    },
+    {
+      "path": "powerbi/screenshots/06-sumber.jpeg",
+      "bytes": 157715,
+      "sha256": "739b446acad8b0ecd2f2c051f385175b2cd1387494e5f301d97c24220894bfd7"
+    },
+    {
+      "path": "powerbi/screenshots/07-drillthrough-jakarta.jpeg",
+      "bytes": 108405,
+      "sha256": "fd98dedbd66d6547a8818be992357d9510e8647b36814274e42408b59db95be8"
+    },
+    {
+      "path": "powerbi/screenshots/08-reopen.jpeg",
+      "bytes": 159022,
+      "sha256": "49e8c2fa9edec3a752e64abeb2d4e13dea53d341a1a582167df7975c5507ec71"
+    },
+    {
+      "path": "powerbi/screenshots/09-aceh.jpeg",
+      "bytes": 129306,
+      "sha256": "cf718ee67d5d9e7e6cdb603891c2894d40cb3002b19d6a1eef5467278112958a"
+    },
+    {
+      "path": "powerbi/screenshots/10-agustus.jpeg",
+      "bytes": 151566,
+      "sha256": "1928e7c4b8a24d5485e8104905daa34878d0f366925e8c790c1313a6eaab65c0"
+    },
+    {
+      "path": "powerbi/screenshots/11-tooltip.jpeg",
+      "bytes": 160273,
+      "sha256": "56002f67d0c2dc67e8ee39f5c83b89459395132fcfd9b1b5be09585853d323df"
+    },
+    {
+      "path": "powerbi/screenshots/12-papua-barat.jpeg",
+      "bytes": 152333,
+      "sha256": "b829ed06539bc4b8621823f8bd2e4601cd4f578e6f5cb7007755e30a3ec4054b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5194,
+      "sha256": "18bc2e0f1c8b0c8e7aab13939d6ac389253a1ad3886949a52470d53b292e5160"
+    },
+    {
+      "path": "requirements-qa.txt",
+      "bytes": 59,
+      "sha256": "3b00896cd9f51af6b0eacae14e9d87da3b7513b7de231b6ad843dc7ac4c7bc61"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 54,
+      "sha256": "6b1ee7117bc07047249835b8236e55ce68489c9772fdd8284bb6b345eef32637"
+    },
+    {
+      "path": "scripts/extract/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/extract/ipm/source.py",
+      "bytes": 4323,
+      "sha256": "96ef7f47946b9d282c865937468e79a59dec0c8c4a6b09ed27e782b3b865119d"
+    },
+    {
+      "path": "scripts/extract/pdrb/source.py",
+      "bytes": 1261,
+      "sha256": "53c95e46bedc1e8c537b98c4bf753e7c0cf9f752ce78ee9cc99a0301e1612e64"
+    },
+    {
+      "path": "scripts/extract/poverty/source.py",
+      "bytes": 3823,
+      "sha256": "ff495c5a3fc6db1bac064140a58e4a8820fbf7700a43884a7c22b975873c2d53"
+    },
+    {
+      "path": "scripts/extract/tpt/source.py",
+      "bytes": 3580,
+      "sha256": "177f9e496244fcceda83d24b77953c128c70be2677764d31cbdf28f5b48216b9"
+    },
+    {
+      "path": "scripts/model.py",
+      "bytes": 7965,
+      "sha256": "c2ba6d60439cf5a58c028b90f54523628e1c12512287064ed0f7167e93d27b06"
+    },
+    {
+      "path": "scripts/pipeline.py",
+      "bytes": 2674,
+      "sha256": "28383286dd2a9fe627e67eeb602b1e990ab0236ec0a789a882f39aa07e4d7980"
+    },
+    {
+      "path": "scripts/registry.py",
+      "bytes": 10486,
+      "sha256": "f0be43a645adb3761c96d4a48b920109b3f4e754f1830d6361dd6039e173f0a8"
+    },
+    {
+      "path": "scripts/report.py",
+      "bytes": 12473,
+      "sha256": "eb61ea692022e5133cee785489cfd2541d72e3bf450c20521b960692ce0cdaa4"
+    },
+    {
+      "path": "scripts/transform/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/transform/facts.py",
+      "bytes": 3344,
+      "sha256": "35b32be30df02f030f1079edcc2f91678e4bc966932869bf269b445c3d24a807"
+    },
+    {
+      "path": "scripts/validate/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/validate/checks.py",
+      "bytes": 6125,
+      "sha256": "fbabcbf6e264bcf71ae19fe3a3332fbf79d91d10db099c8b90063da13eb9eca4"
+    },
+    {
+      "path": "scripts/validate/report.py",
+      "bytes": 4455,
+      "sha256": "60b2ce57a815d2f8a7d78aecba002922644cb2c202eb3fb5f296a385b1568cee"
+    },
+    {
+      "path": "tests/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/test_quality.py",
+      "bytes": 5998,
+      "sha256": "464fafdab0542b78d9fb15285f136524de3c75dace3ab79e57010639e9fd0a4e"
+    },
+    {
+      "path": "tests/test_reconciliation.py",
+      "bytes": 4256,
+      "sha256": "d218887507e4530e7e040ed4bfe2234da4363e28e6f9bc194cdd1473183a27d5"
+    },
+    {
+      "path": "tests/test_report.py",
+      "bytes": 2668,
+      "sha256": "f0189a53223d82cee8dd9d5f77df89d52b04186d18587538474049a274accb3b"
+    }
+  ],
+  "release": "v1-provinsi"
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/1.0.0/schema.json",
+  "layoutOptimization": "None",
+  "themeCollection": {
+    "customTheme": {
+      "name": "IRI_Atlas.json",
+      "reportVersionAtImport": "5.61",
+      "type": "RegisteredResources"
+    }
+  },
+  "resourcePackages": [
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "icon_data.png",
+          "path": "icon_data.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_ipm.png",
+          "path": "icon_ipm.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_people.png",
+          "path": "icon_people.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_poverty.png",
+          "path": "icon_poverty.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_work.png",
+          "path": "icon_work.png",
+          "type": "Image"
+        },
+        {
+          "name": "IRI_Atlas.json",
+          "path": "IRI_Atlas.json",
+          "type": "CustomTheme"
+        },
+        {
+          "name": "iri_background.png",
+          "path": "iri_background.png",
+          "type": "Image"
+        },
+        {
+          "name": "iri_logo.png",
+          "path": "iri_logo.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ]
+}

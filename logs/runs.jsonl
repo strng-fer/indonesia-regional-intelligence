@@ -1,0 +1,1 @@
+{"started_at": "2026-12-13T03:27:37.747649+00:00", "status": "PASS", "checks": 43, "observations": 581, "tables": {"FactPDRB": 152, "FactHDI": 78, "FactPoverty": 156, "FactUnemployment": 195, "DimRegion": 39, "DimYear": 2, "DimSource": 9}}

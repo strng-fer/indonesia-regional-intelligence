@@ -1,0 +1,18 @@
+test_name,dataset,expected,actual,status,evidence,action
+ETL,v1,43,43,PASS,logs/validation_results.csv,Repeat on source changes
+Unittest,v1,16,16,PASS,logs/test_results.txt,Repeat on build
+PBIR,Report,52,52,PASS,logs/schema_results.txt,Repeat on build
+National cards,Indonesia,75.90|8.25|23359.71|4.74,75.90|8.25|23359.71|4.74,PASS,powerbi/screenshots/01-ringkasan.jpeg,Keep survey labels
+Price bases,DKI Jakarta,3926153.30|2263237.04,3926153.30|2263237.04,PASS,powerbi/screenshots/02-ekonomi.jpeg,Retain provisional flag
+Surveys,Indonesia,4.82|4.91|4.76|4.85|4.74,4.82|4.91|4.76|4.85|4.74,PASS,powerbi/screenshots/03-sosial.jpeg,Keep actual dates
+Rank,DKI Jakarta,1,1,PASS,powerbi/screenshots/04-perbandingan.jpeg,Use selected provinces
+Scatter,IPM and poverty,38,38,PASS,powerbi/screenshots/05-keterkaitan.jpeg,Exclude national row
+Observations,Model,581,581,PASS,powerbi/screenshots/06-sumber.jpeg,Check every refresh
+Drillthrough,DKI Jakarta,3926153.30|85.05|4.03|439.12|6.31,3926153.30|85.05|4.03|439.12|6.31,PASS,powerbi/screenshots/07-drillthrough-jakarta.jpeg,Clear drill filter after use
+Reopen,PBIX,National cards loaded,National cards loaded,PASS,powerbi/screenshots/08-reopen.jpeg,Use packaged PBIX
+Slicer,Aceh,257502.43|76.23|12.22|703.33|5.60,257502.43|76.23|12.22|703.33|5.60,PASS,powerbi/screenshots/09-aceh.jpeg,Clear slicer
+Survey filter,2025-08,4.85,4.85,PASS,powerbi/screenshots/10-agustus.jpeg,Other TPT months blank
+Tooltip,Papua Barat,19.58,19.58,PASS,powerbi/screenshots/11-tooltip.jpeg,Keep labels
+Cross-filter,Papua Barat,81807.57|68.48|19.58|102.40|4.34,81807.57|68.48|19.58|102.40|4.34,PASS,powerbi/screenshots/12-papua-barat.jpeg,Clear selection
+Refresh,PBIX,National cards preserved,National cards preserved,PASS,docs/final_qa_report.md,Embedded snapshot only
+Metadata,PDRB,Matching metadata,Generic note conflicts,WARNING,docs/decision_log.md,Use explicit titles and columns

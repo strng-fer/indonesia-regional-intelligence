@@ -1,0 +1,21 @@
+test_distinct_price_bases_are_valid_but_conflicting_label_is_not (test_quality.QualityTests.test_distinct_price_bases_are_valid_but_conflicting_label_is_not) ... ok
+test_duplicate_region_even_if_number_of_rows_is_unchanged (test_quality.QualityTests.test_duplicate_region_even_if_number_of_rows_is_unchanged) ... ok
+test_failed_validation_cannot_publish (test_quality.QualityTests.test_failed_validation_cannot_publish) ... ok
+test_incorrect_month_within_the_source_date_range (test_quality.QualityTests.test_incorrect_month_within_the_source_date_range) ... ok
+test_null_is_missing_zero_is_present (test_quality.QualityTests.test_null_is_missing_zero_is_present) ... ok
+test_publish_rejects_changed_file_before_creating_other_tables (test_quality.QualityTests.test_publish_rejects_changed_file_before_creating_other_tables) ... ok
+test_repeated_business_key_with_different_value (test_quality.QualityTests.test_repeated_business_key_with_different_value) ... ok
+test_revised_pdf_fails_hash_check_even_when_table_is_unchanged (test_quality.QualityTests.test_revised_pdf_fails_hash_check_even_when_table_is_unchanged) ... ok
+test_source_rejects_wrong_price_basis_or_year (test_quality.QualityTests.test_source_rejects_wrong_price_basis_or_year) ... ok
+test_ipm (test_reconciliation.ReconciliationTests.test_ipm) ... ok
+test_pdrb (test_reconciliation.ReconciliationTests.test_pdrb) ... ok
+test_poverty (test_reconciliation.ReconciliationTests.test_poverty) ... ok
+test_tpt (test_reconciliation.ReconciliationTests.test_tpt) ... ok
+test_all_partitions_embed_current_csvs (test_report.ReportTests.test_all_partitions_embed_current_csvs) ... ok
+test_pbix_contains_model_and_all_pages (test_report.ReportTests.test_pbix_contains_model_and_all_pages) ... ok
+test_relationships_and_projection_targets (test_report.ReportTests.test_relationships_and_projection_targets) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.506s
+
+OK

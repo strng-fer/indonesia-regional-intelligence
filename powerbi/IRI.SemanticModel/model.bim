@@ -1,0 +1,812 @@
+{
+  "name": "IRI",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "DimRegion",
+        "columns": [
+          {
+            "name": "region_code",
+            "sourceColumn": "region_code",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Wilayah",
+            "sourceColumn": "Wilayah",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "Tingkat",
+            "sourceColumn": "Tingkat",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "first_year",
+            "sourceColumn": "first_year",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "last_year",
+            "sourceColumn": "last_year",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimRegion",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Snapshot = Binary.FromText(\"cmVnaW9uX2NvZGUscmVnaW9uX25hbWUscmVnaW9uX2xldmVsLGZpcnN0X3llYXIsbGFzdF95ZWFyCjExMDAwMDAsQWNlaCxQcm92aW5jZSwyMDI0LDIwMjUKMTIwMDAwMCxTdW1hdGVyYSBVdGFyYSxQcm92aW5jZSwyMDI0LDIwMjUKMTMwMDAwMCxTdW1hdGVyYSBCYXJhdCxQcm92aW5jZSwyMDI0LDIwMjUKMTQwMDAwMCxSaWF1LFByb3ZpbmNlLDIwMjQsMjAyNQoxNTAwMDAwLEphbWJpLFByb3ZpbmNlLDIwMjQsMjAyNQoxNjAwMDAwLFN1bWF0ZXJhIFNlbGF0YW4sUHJvdmluY2UsMjAyNCwyMDI1CjE3MDAwMDAsQmVuZ2t1bHUsUHJvdmluY2UsMjAyNCwyMDI1CjE4MDAwMDAsTGFtcHVuZyxQcm92aW5jZSwyMDI0LDIwMjUKMTkwMDAwMCxLZXB1bGF1YW4gQmFuZ2thIEJlbGl0dW5nLFByb3ZpbmNlLDIwMjQsMjAyNQoyMTAwMDAwLEtlcHVsYXVhbiBSaWF1LFByb3ZpbmNlLDIwMjQsMjAyNQozMTAwMDAwLERLSSBKYWthcnRhLFByb3ZpbmNlLDIwMjQsMjAyNQozMjAwMDAwLEphd2EgQmFyYXQsUHJvdmluY2UsMjAyNCwyMDI1CjMzMDAwMDAsSmF3YSBUZW5nYWgsUHJvdmluY2UsMjAyNCwyMDI1CjM0MDAwMDAsREkgWW9neWFrYXJ0YSxQcm92aW5jZSwyMDI0LDIwMjUKMzUwMDAwMCxKYXdhIFRpbXVyLFByb3ZpbmNlLDIwMjQsMjAyNQozNjAwMDAwLEJhbnRlbixQcm92aW5jZSwyMDI0LDIwMjUKNTEwMDAwMCxCYWxpLFByb3ZpbmNlLDIwMjQsMjAyNQo1MjAwMDAwLE51c2EgVGVuZ2dhcmEgQmFyYXQsUHJvdmluY2UsMjAyNCwyMDI1CjUzMDAwMDAsTnVzYSBUZW5nZ2FyYSBUaW11cixQcm92aW5jZSwyMDI0LDIwMjUKNjEwMDAwMCxLYWxpbWFudGFuIEJhcmF0LFByb3ZpbmNlLDIwMjQsMjAyNQo2MjAwMDAwLEthbGltYW50YW4gVGVuZ2FoLFByb3ZpbmNlLDIwMjQsMjAyNQo2MzAwMDAwLEthbGltYW50YW4gU2VsYXRhbixQcm92aW5jZSwyMDI0LDIwMjUKNjQwMDAwMCxLYWxpbWFudGFuIFRpbXVyLFByb3ZpbmNlLDIwMjQsMjAyNQo2NTAwMDAwLEthbGltYW50YW4gVXRhcmEsUHJvdmluY2UsMjAyNCwyMDI1CjcxMDAwMDAsU3VsYXdlc2kgVXRhcmEsUHJvdmluY2UsMjAyNCwyMDI1CjcyMDAwMDAsU3VsYXdlc2kgVGVuZ2FoLFByb3ZpbmNlLDIwMjQsMjAyNQo3MzAwMDAwLFN1bGF3ZXNpIFNlbGF0YW4sUHJvdmluY2UsMjAyNCwyMDI1Cjc0MDAwMDAsU3VsYXdlc2kgVGVuZ2dhcmEsUHJvdmluY2UsMjAyNCwyMDI1Cjc1MDAwMDAsR29yb250YWxvLFByb3ZpbmNlLDIwMjQsMjAyNQo3NjAwMDAwLFN1bGF3ZXNpIEJhcmF0LFByb3ZpbmNlLDIwMjQsMjAyNQo4MTAwMDAwLE1hbHVrdSxQcm92aW5jZSwyMDI0LDIwMjUKODIwMDAwMCxNYWx1a3UgVXRhcmEsUHJvdmluY2UsMjAyNCwyMDI1CjkxMDAwMDAsUGFwdWEgQmFyYXQsUHJvdmluY2UsMjAyNCwyMDI1CjkyMDAwMDAsUGFwdWEgQmFyYXQgRGF5YSxQcm92aW5jZSwyMDI0LDIwMjUKOTQwMDAwMCxQYXB1YSxQcm92aW5jZSwyMDI0LDIwMjUKOTUwMDAwMCxQYXB1YSBTZWxhdGFuLFByb3ZpbmNlLDIwMjQsMjAyNQo5NjAwMDAwLFBhcHVhIFRlbmdhaCxQcm92aW5jZSwyMDI0LDIwMjUKOTcwMDAwMCxQYXB1YSBQZWd1bnVuZ2FuLFByb3ZpbmNlLDIwMjQsMjAyNQowMDAwMDAwLEluZG9uZXNpYSxOYXRpb25hbCwyMDI0LDIwMjUK\", BinaryEncoding.Base64),",
+                "    Rows = Csv.Document(Snapshot, [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Rows, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"region_code\", type text}, {\"region_name\", type text}, {\"region_level\", type text}, {\"first_year\", type text}, {\"last_year\", type text}}, \"en-US\")",
+                "in",
+                "    Table.RenameColumns(Typed, {{\"region_name\", \"Wilayah\"}, {\"region_level\", \"Tingkat\"}})"
+              ]
+            }
+          }
+        ],
+        "measures": []
+      },
+      {
+        "name": "DimSource",
+        "columns": [
+          {
+            "name": "Sumber",
+            "sourceColumn": "Sumber",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "Tabel resmi",
+            "sourceColumn": "Tabel resmi",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "URL BPS",
+            "sourceColumn": "URL BPS",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": false,
+            "dataCategory": "WebUrl"
+          },
+          {
+            "name": "Diunduh",
+            "sourceColumn": "Diunduh",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "Penerbit",
+            "sourceColumn": "Penerbit",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "Satuan",
+            "sourceColumn": "Satuan",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "methodology_notes",
+            "sourceColumn": "methodology_notes",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Arsip",
+            "sourceColumn": "Arsip",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": false
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimSource",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Snapshot = Binary.FromText(\"c291cmNlX2lkLG9mZmljaWFsX3RhYmxlX3RpdGxlLHNvdXJjZV91cmwscmV0cmlldmVkX2F0LHB1Ymxpc2hlcix1bml0LG1ldGhvZG9sb2d5X25vdGVzLGV2aWRlbmNlX2ZpbGUKQURIQl8yMDI0LCJQcm9kdWsgRG9tZXN0aWsgUmVnaW9uYWwgQnJ1dG8gQXRhcyBEYXNhciBIYXJnYSBCZXJsYWt1wqAgTWVudXJ1dCBQcm92aW5zaSAobWlsaWFyIHJ1cGlhaCksIDIwMjQiLGh0dHBzOi8vd3d3LmJwcy5nby5pZC9pZC9zdGF0aXN0aWNzLXRhYmxlLzMvV2tkVk1XUllWbkJrTW5CdlZFaEtTVmt5V1hoTmJsWnRUakpTYm1SNk1Ea2pNdyUzRCUzRC9wcm9kdWstZG9tZXN0aWstcmVnaW9uYWwtYnJ1dG8tYXRhcy1kYXNhci1oYXJnYS1iZXJsYWt1LW1lbnVydXQtcHJvdmluc2ktLW1pbGlhci1ydXBpYWgtLS0yMDIyLmh0bWw/eWVhcj0yMDI0LDIwMjYtMTItMTNUMDM6MjM6MzEuNTE4NjI0KzAwOjAwLEJhZGFuIFB1c2F0IFN0YXRpc3RpayxtaWxpYXIgcnVwaWFoLCJQRFJCIHRhaHVuYW4gaGFyZ2EgYmVybGFrdSwgbm9taW5hbC4iLGRhdGEvcmF3L3BkcmJfc2VyaWVzLzAuaHRtbApBREhCXzIwMjUsIlByb2R1ayBEb21lc3RpayBSZWdpb25hbCBCcnV0byBBdGFzIERhc2FyIEhhcmdhIEJlcmxha3XCoCBNZW51cnV0IFByb3ZpbnNpIChtaWxpYXIgcnVwaWFoKSwgMjAyNSIsaHR0cHM6Ly93d3cuYnBzLmdvLmlkL2lkL3N0YXRpc3RpY3MtdGFibGUvMy9Xa2RWTVdSWVZuQmtNbkJ2VkVoS1NWa3lXWGhOYmxadFRqSlNibVI2TURrak13JTNEJTNEL3Byb2R1ay1kb21lc3Rpay1yZWdpb25hbC1icnV0by1hdGFzLWRhc2FyLWhhcmdhLWJlcmxha3UtbWVudXJ1dC1wcm92aW5zaS0tbWlsaWFyLXJ1cGlhaC0tLTIwMjIuaHRtbD95ZWFyPTIwMjUsMjAyNi0xMi0xM1QwMzoyMjo1Ny4wNjU3NjgrMDA6MDAsQmFkYW4gUHVzYXQgU3RhdGlzdGlrLG1pbGlhciBydXBpYWgsIlBEUkIgdGFodW5hbiBoYXJnYSBiZXJsYWt1LCBub21pbmFsLiIsZGF0YS9yYXcvcGRyYi8wLmh0bWwKQURIS18yMDI0LCJQcm9kdWsgRG9tZXN0aWsgUmVnaW9uYWwgQnJ1dG8gQXRhcyBEYXNhciBIYXJnYSBLb25zdGFuIDIwMTDCoCBNZW51cnV0IFByb3ZpbnNpIChtaWxpYXIgcnVwaWFoKSwgMjAyNCIsaHR0cHM6Ly93d3cuYnBzLmdvLmlkL2lkL3N0YXRpc3RpY3MtdGFibGUvMy9ZakowV0dORVJteGhNVVY1VWtkb2VGSXdTWEpqUlVvMFpFUkdhbFZVTURrak13JTNEJTNEL3Byb2R1ay1kb21lc3Rpay1yZWdpb25hbC1icnV0by1hdGFzLWRhc2FyLWhhcmdhLWtvbnN0YW4tMjAxMC0tbWVudXJ1dC1wcm92aW5zaS0tMjAxNC5odG1sP3llYXI9MjAyNCwyMDI2LTEyLTEzVDAzOjIzOjMxLjUwMTUwNiswMDowMCxCYWRhbiBQdXNhdCBTdGF0aXN0aWssbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxQRFJCIHRhaHVuYW4gaGFyZ2Ega29uc3RhbiAyMDEwIG1lbnVydXQganVkdWwgZGFuIGtvbG9tLiBNZXRhZGF0YSBnZW5lcmlrIFBEQiAoTm9taW5hbCkgdGlkYWsgc2VzdWFpLixkYXRhL3Jhdy9wZHJiX3Nlcmllcy8yLmh0bWwKQURIS18yMDI1LCJQcm9kdWsgRG9tZXN0aWsgUmVnaW9uYWwgQnJ1dG8gQXRhcyBEYXNhciBIYXJnYSBLb25zdGFuIDIwMTDCoCBNZW51cnV0IFByb3ZpbnNpIChtaWxpYXIgcnVwaWFoKSwgMjAyNSIsaHR0cHM6Ly93d3cuYnBzLmdvLmlkL2lkL3N0YXRpc3RpY3MtdGFibGUvMy9ZakowV0dORVJteGhNVVY1VWtkb2VGSXdTWEpqUlVvMFpFUkdhbFZVTURrak13JTNEJTNEL3Byb2R1ay1kb21lc3Rpay1yZWdpb25hbC1icnV0by1hdGFzLWRhc2FyLWhhcmdhLWtvbnN0YW4tMjAxMC0tbWVudXJ1dC1wcm92aW5zaS0tMjAxNC5odG1sP3llYXI9MjAyNSwyMDI2LTEyLTEzVDAzOjIzOjMxLjUxODYyNCswMDowMCxCYWRhbiBQdXNhdCBTdGF0aXN0aWssbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxQRFJCIHRhaHVuYW4gaGFyZ2Ega29uc3RhbiAyMDEwIG1lbnVydXQganVkdWwgZGFuIGtvbG9tLiBNZXRhZGF0YSBnZW5lcmlrIFBEQiAoTm9taW5hbCkgdGlkYWsgc2VzdWFpLixkYXRhL3Jhdy9wZHJiX3Nlcmllcy8xLmh0bWwKSVBNXzIwMjQsIkluZGVrcyBQZW1iYW5ndW5hbiBNYW51c2lhIE1lbnVydXQgUHJvdmluc2ksIDIwMjQiLGh0dHBzOi8vd3d3LmJwcy5nby5pZC9pZC9zdGF0aXN0aWNzLXRhYmxlLzMvVjI1R2FGTkhhRXhhTW5oSVRtMXNXbVJyVWxKWmVsSnpZVWMxU0dSNk1Ea2pNdyUzRCUzRC9pbmRla3MtcGVtYmFuZ3VuYW4tbWFudXNpYS1tZW51cnV0LXByb3ZpbnNpLS0yMDIyLmh0bWw/eWVhcj0yMDI0LDIwMjYtMTItMTNUMDM6MjI6NDAuODEzMDY4KzAwOjAwLEJhZGFuIFB1c2F0IFN0YXRpc3Rpayxwb2luIGluZGVrcywiSW5kZWtzIFBlbWJhbmd1bmFuIE1hbnVzaWEgKE1ldG9kZSAyMDE0KS4gSW5kZWtzIHRhaHVuYW4sIDDigJMxMDAsIGR1YSBkZXNpbWFsLiIsZGF0YS9yYXcvaXBtL2lwbV9wcm92aW5zaV8yMDI0XzIwMjYxMjEzVDAzMjI0MFouaHRtbApJUE1fMjAyNSwiSW5kZWtzIFBlbWJhbmd1bmFuIE1hbnVzaWEgTWVudXJ1dCBQcm92aW5zaSwgMjAyNSIsaHR0cHM6Ly93d3cuYnBzLmdvLmlkL2lkL3N0YXRpc3RpY3MtdGFibGUvMy9WMjVHYUZOSGFFeGFNbmhJVG0xc1dtUnJVbEpaZWxKellVYzFTR1I2TURrak13JTNEJTNEL2luZGVrcy1wZW1iYW5ndW5hbi1tYW51c2lhLW1lbnVydXQtcHJvdmluc2ktLTIwMjIuaHRtbD95ZWFyPTIwMjUsMjAyNi0xMi0xM1QwMzoyMjozOS41OTkwMzgrMDA6MDAsQmFkYW4gUHVzYXQgU3RhdGlzdGlrLHBvaW4gaW5kZWtzLCJJbmRla3MgUGVtYmFuZ3VuYW4gTWFudXNpYSAoTWV0b2RlIDIwMTQpLiBJbmRla3MgdGFodW5hbiwgMOKAkzEwMCwgZHVhIGRlc2ltYWwuIixkYXRhL3Jhdy9pcG0vaXBtX3Byb3ZpbnNpXzIwMjVfMjAyNjEyMTNUMDMyMjM5Wi5odG1sClBPVl9SQVRFXzIwMjUsIlRhYmVsIDggUGVyc2VudGFzZSBQZW5kdWR1ayBNaXNraW4gTWVudXJ1dCBQcm92aW5zaSwgTWFyZXQgMjAyNSBkYW4gU2VwdGVtYmVyIDIwMjUiLGh0dHBzOi8vd3d3LmJwcy5nby5pZC9pZC9wcmVzc3JlbGVhc2UvMjAyNi8wMi8wNS8yNTM2L3Byb2ZpbC1rZW1pc2tpbmFuLmh0bWwsMjAyNi0xMi0xM1QxMDoyMjoyOS45ODQ2NjcrMDc6MDAsQmFkYW4gUHVzYXQgU3RhdGlzdGlrLHBlcnNlbiwiU3VzZW5hcy4gUGVuZ2VsdWFyYW4gcGVyIGthcGl0YSBkaSBiYXdhaCBnYXJpcyBrZW1pc2tpbmFuLiBUb3RhbCBwZXJrb3RhYW4gZGFuIHBlcmRlc2Fhbiwga29sb20gKDYpIGRhbiAoNykuIixkYXRhL3Jhdy9wb3ZlcnR5L0JQU19CUlNfMjUzNl8yMDI1LTA5LnBkZgpQT1ZfQ09VTlRfMjAyNSwiVGFiZWwgNyBKdW1sYWggUGVuZHVkdWsgTWlza2luIE1lbnVydXQgUHJvdmluc2ksIE1hcmV0IDIwMjUgZGFuIFNlcHRlbWJlciAyMDI1IixodHRwczovL3d3dy5icHMuZ28uaWQvaWQvcHJlc3NyZWxlYXNlLzIwMjYvMDIvMDUvMjUzNi9wcm9maWwta2VtaXNraW5hbi5odG1sLDIwMjYtMTItMTNUMTA6MjI6MjkuOTg0NjY3KzA3OjAwLEJhZGFuIFB1c2F0IFN0YXRpc3RpayxyaWJ1IG9yYW5nLCJTdXNlbmFzLiBQZW5nZWx1YXJhbiBwZXIga2FwaXRhIGRpIGJhd2FoIGdhcmlzIGtlbWlza2luYW4uIFRvdGFsIHBlcmtvdGFhbiBkYW4gcGVyZGVzYWFuLCBrb2xvbSAoNikgZGFuICg3KS4iLGRhdGEvcmF3L3BvdmVydHkvQlBTX0JSU18yNTM2XzIwMjUtMDkucGRmClRQVF8yMDI1MTEsIkxhbXBpcmFuIDIgVGluZ2thdCBQZW5nYW5nZ3VyYW4gVGVyYnVrYSBNZW51cnV0IFByb3ZpbnNpIChwZXJzZW4pLCBGZWJydWFyaSAyMDI0LU5vdmVtYmVyIDIwMjUiLGh0dHBzOi8vcGFwdWEuYnBzLmdvLmlkL2lkL3ByZXNzcmVsZWFzZS8yMDI2LzAyLzA2LzE0MjYva2VhZGFhbi1rZXRlbmFnYWtlcmphYW4tcHJvdmluc2ktcGFwdWEtcGVndW51bmdhbi0tbm92ZW1iZXItMjAyNS5odG1sLDIwMjYtMTItMTNUMTA6MjI6MzkuNjI5MTM2KzA3OjAwLEJhZGFuIFB1c2F0IFN0YXRpc3RpayBQcm92aW5zaSBQYXB1YSxwZXJzZW4sIlNha2VybmFzLiBQZXJzZW50YXNlIHBlbmdhbmdndXIgZGFsYW0gYW5na2F0YW4ga2VyamEsIHRvdGFsIGtlZHVhIGplbmlzIGtlbGFtaW4uIExhbXBpcmFuIDIsIGhhbGFtYW4gMTQuIixkYXRhL3Jhdy90cHQvYnBzLWJycy0yMDI1MTEucGRmCg==\", BinaryEncoding.Base64),",
+                "    Rows = Csv.Document(Snapshot, [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Rows, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"source_id\", type text}, {\"official_table_title\", type text}, {\"source_url\", type text}, {\"retrieved_at\", type text}, {\"publisher\", type text}, {\"unit\", type text}, {\"methodology_notes\", type text}, {\"evidence_file\", type text}}, \"en-US\")",
+                "in",
+                "    Table.RenameColumns(Typed, {{\"source_id\", \"Sumber\"}, {\"official_table_title\", \"Tabel resmi\"}, {\"source_url\", \"URL BPS\"}, {\"retrieved_at\", \"Diunduh\"}, {\"publisher\", \"Penerbit\"}, {\"unit\", \"Satuan\"}, {\"evidence_file\", \"Arsip\"}})"
+              ]
+            }
+          }
+        ],
+        "measures": []
+      },
+      {
+        "name": "DimYear",
+        "columns": [
+          {
+            "name": "Tahun",
+            "sourceColumn": "Tahun",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": false
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimYear",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Snapshot = Binary.FromText(\"eWVhcgoyMDI0CjIwMjUK\", BinaryEncoding.Base64),",
+                "    Rows = Csv.Document(Snapshot, [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Rows, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"year\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Table.RenameColumns(Typed, {{\"year\", \"Tahun\"}})"
+              ]
+            }
+          }
+        ],
+        "measures": []
+      },
+      {
+        "name": "FactHDI",
+        "columns": [
+          {
+            "name": "region_code",
+            "sourceColumn": "region_code",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Periode",
+            "sourceColumn": "Periode",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "Tahun",
+            "sourceColumn": "Tahun",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "indicator_code",
+            "sourceColumn": "indicator_code",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "value",
+            "sourceColumn": "value",
+            "dataType": "double",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Satuan",
+            "sourceColumn": "Satuan",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Sumber",
+            "sourceColumn": "Sumber",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "revision",
+            "sourceColumn": "revision",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "methodology",
+            "sourceColumn": "methodology",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactHDI",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Snapshot = Binary.FromText(\"cmVnaW9uX2NvZGUsb2JzZXJ2YXRpb25fcGVyaW9kLHllYXIsaW5kaWNhdG9yX2NvZGUsdmFsdWUsdW5pdCxzb3VyY2VfaWQscmV2aXNpb24sbWV0aG9kb2xvZ3kKMTEwMDAwMCwyMDI0LDIwMjQsSVBNLDc1LjM2LHBvaW4gaW5kZWtzLElQTV8yMDI0LCxNZXRvZGUgMjAxNAoxMjAwMDAwLDIwMjQsMjAyNCxJUE0sNzUuNzYscG9pbiBpbmRla3MsSVBNXzIwMjQsLE1ldG9kZSAyMDE0CjEzMDAwMDAsMjAyNCwyMDI0LElQTSw3Ni40Myxwb2luIGluZGVrcyxJUE1fMjAyNCwsTWV0b2RlIDIwMTQKMTQwMDAwMCwyMDI0LDIwMjQsSVBNLDc1LjY3LHBvaW4gaW5kZWtzLElQTV8yMDI0LCxNZXRvZGUgMjAxNAoxNTAwMDAwLDIwMjQsMjAyNCxJUE0sNzQuMzYscG9pbiBpbmRla3MsSVBNXzIwMjQsLE1ldG9kZSAyMDE0CjE2MDAwMDAsMjAyNCwyMDI0LElQTSw3My44NCxwb2luIGluZGVrcyxJUE1fMjAyNCwsTWV0b2RlIDIwMTQKMTcwMDAwMCwyMDI0LDIwMjQsSVBNLDc0LjkxLHBvaW4gaW5kZWtzLElQTV8yMDI0LCxNZXRvZGUgMjAxNAoxODAwMDAwLDIwMjQsMjAyNCxJUE0sNzMuMTMscG9pbiBpbmRla3MsSVBNXzIwMjQsLE1ldG9kZSAyMDE0CjE5MDAwMDAsMjAyNCwyMDI0LElQTSw3NC41NSxwb2luIGluZGVrcyxJUE1fMjAyNCwsTWV0b2RlIDIwMTQKMjEwMDAwMCwyMDI0LDIwMjQsSVBNLDc5Ljg5LHBvaW4gaW5kZWtzLElQTV8yMDI0LCxNZXRvZGUgMjAxNAozMTAwMDAwLDIwMjQsMjAyNCxJUE0sODQuMTUscG9pbiBpbmRla3MsSVBNXzIwMjQsLE1ldG9kZSAyMDE0CjMyMDAwMDAsMjAyNCwyMDI0LElQTSw3NC45Mixwb2luIGluZGVrcyxJUE1fMjAyNCwsTWV0b2RlIDIwMTQKMzMwMDAwMCwyMDI0LDIwMjQsSVBNLDczLjg3LHBvaW4gaW5kZWtzLElQTV8yMDI0LCxNZXRvZGUgMjAxNAozNDAwMDAwLDIwMjQsMjAyNCxJUE0sODEuNjIscG9pbiBpbmRla3MsSVBNXzIwMjQsLE1ldG9kZSAyMDE0CjM1MDAwMDAsMjAyNCwyMDI0LElQTSw3NS4zNSxwb2luIGluZGVrcyxJUE1fMjAyNCwsTWV0b2RlIDIwMTQKMzYwMDAwMCwyMDI0LDIwMjQsSVBNLDc2LjM1LHBvaW4gaW5kZWtzLElQTV8yMDI0LCxNZXRvZGUgMjAxNAo1MTAwMDAwLDIwMjQsMjAyNCxJUE0sNzguNjMscG9pbiBpbmRla3MsSVBNXzIwMjQsLE1ldG9kZSAyMDE0CjUyMDAwMDAsMjAyNCwyMDI0LElQTSw3My4xMCxwb2luIGluZGVrcyxJUE1fMjAyNCwsTWV0b2RlIDIwMTQKNTMwMDAwMCwyMDI0LDIwMjQsSVBNLDY5LjE0LHBvaW4gaW5kZWtzLElQTV8yMDI0LCxNZXRvZGUgMjAxNAo2MTAwMDAwLDIwMjQsMjAyNCxJUE0sNzEuMTkscG9pbiBpbmRla3MsSVBNXzIwMjQsLE1ldG9kZSAyMDE0CjYyMDAwMDAsMjAyNCwyMDI0LElQTSw3NC4yOCxwb2luIGluZGVrcyxJUE1fMjAyNCwsTWV0b2RlIDIwMTQKNjMwMDAwMCwyMDI0LDIwMjQsSVBNLDc1LjE5LHBvaW4gaW5kZWtzLElQTV8yMDI0LCxNZXRvZGUgMjAxNAo2NDAwMDAwLDIwMjQsMjAyNCxJUE0sNzguNzkscG9pbiBpbmRla3MsSVBNXzIwMjQsLE1ldG9kZSAyMDE0CjY1MDAwMDAsMjAyNCwyMDI0LElQTSw3My40MSxwb2luIGluZGVrcyxJUE1fMjAyNCwsTWV0b2RlIDIwMTQKNzEwMDAwMCwyMDI0LDIwMjQsSVBNLDc1LjY4LHBvaW4gaW5kZWtzLElQTV8yMDI0LCxNZXRvZGUgMjAxNAo3MjAwMDAwLDIwMjQsMjAyNCxJUE0sNzIuMjQscG9pbiBpbmRla3MsSVBNXzIwMjQsLE1ldG9kZSAyMDE0CjczMDAwMDAsMjAyNCwyMDI0LElQTSw3NS4xOCxwb2luIGluZGVrcyxJUE1fMjAyNCwsTWV0b2RlIDIwMTQKNzQwMDAwMCwyMDI0LDIwMjQsSVBNLDczLjYyLHBvaW4gaW5kZWtzLElQTV8yMDI0LCxNZXRvZGUgMjAxNAo3NTAwMDAwLDIwMjQsMjAyNCxJUE0sNzIuMDEscG9pbiBpbmRla3MsSVBNXzIwMjQsLE1ldG9kZSAyMDE0Cjc2MDAwMDAsMjAyNCwyMDI0LElQTSw3MC40Nixwb2luIGluZGVrcyxJUE1fMjAyNCwsTWV0b2RlIDIwMTQKODEwMDAwMCwyMDI0LDIwMjQsSVBNLDczLjQwLHBvaW4gaW5kZWtzLElQTV8yMDI0LCxNZXRvZGUgMjAxNAo4MjAwMDAwLDIwMjQsMjAyNCxJUE0sNzEuODQscG9pbiBpbmRla3MsSVBNXzIwMjQsLE1ldG9kZSAyMDE0CjkxMDAwMDAsMjAyNCwyMDI0LElQTSw2Ny42OSxwb2luIGluZGVrcyxJUE1fMjAyNCwsTWV0b2RlIDIwMTQKOTIwMDAwMCwyMDI0LDIwMjQsSVBNLDY5LjY1LHBvaW4gaW5kZWtzLElQTV8yMDI0LCxNZXRvZGUgMjAxNAo5NDAwMDAwLDIwMjQsMjAyNCxJUE0sNzMuODMscG9pbiBpbmRla3MsSVBNXzIwMjQsLE1ldG9kZSAyMDE0Cjk1MDAwMDAsMjAyNCwyMDI0LElQTSw2OC44Nixwb2luIGluZGVrcyxJUE1fMjAyNCwsTWV0b2RlIDIwMTQKOTYwMDAwMCwyMDI0LDIwMjQsSVBNLDYwLjI1LHBvaW4gaW5kZWtzLElQTV8yMDI0LCxNZXRvZGUgMjAxNAo5NzAwMDAwLDIwMjQsMjAyNCxJUE0sNTQuNDMscG9pbiBpbmRla3MsSVBNXzIwMjQsLE1ldG9kZSAyMDE0CjAwMDAwMDAsMjAyNCwyMDI0LElQTSw3NS4wMixwb2luIGluZGVrcyxJUE1fMjAyNCwsTWV0b2RlIDIwMTQKMTEwMDAwMCwyMDI1LDIwMjUsSVBNLDc2LjIzLHBvaW4gaW5kZWtzLElQTV8yMDI1LCxNZXRvZGUgMjAxNAoxMjAwMDAwLDIwMjUsMjAyNSxJUE0sNzYuNDcscG9pbiBpbmRla3MsSVBNXzIwMjUsLE1ldG9kZSAyMDE0CjEzMDAwMDAsMjAyNSwyMDI1LElQTSw3Ny4yNyxwb2luIGluZGVrcyxJUE1fMjAyNSwsTWV0b2RlIDIwMTQKMTQwMDAwMCwyMDI1LDIwMjUsSVBNLDc2LjMxLHBvaW4gaW5kZWtzLElQTV8yMDI1LCxNZXRvZGUgMjAxNAoxNTAwMDAwLDIwMjUsMjAyNSxJUE0sNzUuMTMscG9pbiBpbmRla3MsSVBNXzIwMjUsLE1ldG9kZSAyMDE0CjE2MDAwMDAsMjAyNSwyMDI1LElQTSw3NC43Nixwb2luIGluZGVrcyxJUE1fMjAyNSwsTWV0b2RlIDIwMTQKMTcwMDAwMCwyMDI1LDIwMjUsSVBNLDc1LjY4LHBvaW4gaW5kZWtzLElQTV8yMDI1LCxNZXRvZGUgMjAxNAoxODAwMDAwLDIwMjUsMjAyNSxJUE0sNzMuOTgscG9pbiBpbmRla3MsSVBNXzIwMjUsLE1ldG9kZSAyMDE0CjE5MDAwMDAsMjAyNSwyMDI1LElQTSw3NS4yNixwb2luIGluZGVrcyxJUE1fMjAyNSwsTWV0b2RlIDIwMTQKMjEwMDAwMCwyMDI1LDIwMjUsSVBNLDgwLjUzLHBvaW4gaW5kZWtzLElQTV8yMDI1LCxNZXRvZGUgMjAxNAozMTAwMDAwLDIwMjUsMjAyNSxJUE0sODUuMDUscG9pbiBpbmRla3MsSVBNXzIwMjUsLE1ldG9kZSAyMDE0CjMyMDAwMDAsMjAyNSwyMDI1LElQTSw3NS45MCxwb2luIGluZGVrcyxJUE1fMjAyNSwsTWV0b2RlIDIwMTQKMzMwMDAwMCwyMDI1LDIwMjUsSVBNLDc0Ljc3LHBvaW4gaW5kZWtzLElQTV8yMDI1LCxNZXRvZGUgMjAxNAozNDAwMDAwLDIwMjUsMjAyNSxJUE0sODIuNDgscG9pbiBpbmRla3MsSVBNXzIwMjUsLE1ldG9kZSAyMDE0CjM1MDAwMDAsMjAyNSwyMDI1LElQTSw3Ni4xMyxwb2luIGluZGVrcyxJUE1fMjAyNSwsTWV0b2RlIDIwMTQKMzYwMDAwMCwyMDI1LDIwMjUsSVBNLDc3LjI1LHBvaW4gaW5kZWtzLElQTV8yMDI1LCxNZXRvZGUgMjAxNAo1MTAwMDAwLDIwMjUsMjAyNSxJUE0sNzkuMzcscG9pbiBpbmRla3MsSVBNXzIwMjUsLE1ldG9kZSAyMDE0CjUyMDAwMDAsMjAyNSwyMDI1LElQTSw3My45Nyxwb2luIGluZGVrcyxJUE1fMjAyNSwsTWV0b2RlIDIwMTQKNTMwMDAwMCwyMDI1LDIwMjUsSVBNLDY5Ljg5LHBvaW4gaW5kZWtzLElQTV8yMDI1LCxNZXRvZGUgMjAxNAo2MTAwMDAwLDIwMjUsMjAyNSxJUE0sNzIuMDkscG9pbiBpbmRla3MsSVBNXzIwMjUsLE1ldG9kZSAyMDE0CjYyMDAwMDAsMjAyNSwyMDI1LElQTSw3NC44Nixwb2luIGluZGVrcyxJUE1fMjAyNSwsTWV0b2RlIDIwMTQKNjMwMDAwMCwyMDI1LDIwMjUsSVBNLDc2LjEwLHBvaW4gaW5kZWtzLElQTV8yMDI1LCxNZXRvZGUgMjAxNAo2NDAwMDAwLDIwMjUsMjAyNSxJUE0sNzkuMzkscG9pbiBpbmRla3MsSVBNXzIwMjUsLE1ldG9kZSAyMDE0CjY1MDAwMDAsMjAyNSwyMDI1LElQTSw3NC4wNCxwb2luIGluZGVrcyxJUE1fMjAyNSwsTWV0b2RlIDIwMTQKNzEwMDAwMCwyMDI1LDIwMjUsSVBNLDc2LjMyLHBvaW4gaW5kZWtzLElQTV8yMDI1LCxNZXRvZGUgMjAxNAo3MjAwMDAwLDIwMjUsMjAyNSxJUE0sNzIuODIscG9pbiBpbmRla3MsSVBNXzIwMjUsLE1ldG9kZSAyMDE0CjczMDAwMDAsMjAyNSwyMDI1LElQTSw3NS45Mixwb2luIGluZGVrcyxJUE1fMjAyNSwsTWV0b2RlIDIwMTQKNzQwMDAwMCwyMDI1LDIwMjUsSVBNLDc0LjI1LHBvaW4gaW5kZWtzLElQTV8yMDI1LCxNZXRvZGUgMjAxNAo3NTAwMDAwLDIwMjUsMjAyNSxJUE0sNzIuNjIscG9pbiBpbmRla3MsSVBNXzIwMjUsLE1ldG9kZSAyMDE0Cjc2MDAwMDAsMjAyNSwyMDI1LElQTSw3MS4xNixwb2luIGluZGVrcyxJUE1fMjAyNSwsTWV0b2RlIDIwMTQKODEwMDAwMCwyMDI1LDIwMjUsSVBNLDc0LjA5LHBvaW4gaW5kZWtzLElQTV8yMDI1LCxNZXRvZGUgMjAxNAo4MjAwMDAwLDIwMjUsMjAyNSxJUE0sNzIuNTIscG9pbiBpbmRla3MsSVBNXzIwMjUsLE1ldG9kZSAyMDE0CjkxMDAwMDAsMjAyNSwyMDI1LElQTSw2OC40OCxwb2luIGluZGVrcyxJUE1fMjAyNSwsTWV0b2RlIDIwMTQKOTIwMDAwMCwyMDI1LDIwMjUsSVBNLDcwLjU1LHBvaW4gaW5kZWtzLElQTV8yMDI1LCxNZXRvZGUgMjAxNAo5NDAwMDAwLDIwMjUsMjAyNSxJUE0sNzQuNjkscG9pbiBpbmRla3MsSVBNXzIwMjUsLE1ldG9kZSAyMDE0Cjk1MDAwMDAsMjAyNSwyMDI1LElQTSw2OS41NCxwb2luIGluZGVrcyxJUE1fMjAyNSwsTWV0b2RlIDIwMTQKOTYwMDAwMCwyMDI1LDIwMjUsSVBNLDYwLjY0LHBvaW4gaW5kZWtzLElQTV8yMDI1LCxNZXRvZGUgMjAxNAo5NzAwMDAwLDIwMjUsMjAyNSxJUE0sNTQuOTEscG9pbiBpbmRla3MsSVBNXzIwMjUsLE1ldG9kZSAyMDE0CjAwMDAwMDAsMjAyNSwyMDI1LElQTSw3NS45MCxwb2luIGluZGVrcyxJUE1fMjAyNSwsTWV0b2RlIDIwMTQK\", BinaryEncoding.Base64),",
+                "    Rows = Csv.Document(Snapshot, [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Rows, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"region_code\", type text}, {\"observation_period\", type text}, {\"year\", Int64.Type}, {\"indicator_code\", type text}, {\"value\", type number}, {\"unit\", type text}, {\"source_id\", type text}, {\"revision\", type text}, {\"methodology\", type text}}, \"en-US\")",
+                "in",
+                "    Table.RenameColumns(Typed, {{\"observation_period\", \"Periode\"}, {\"year\", \"Tahun\"}, {\"unit\", \"Satuan\"}, {\"source_id\", \"Sumber\"}})"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "IPM",
+            "expression": "CALCULATE(IF(COUNTROWS('FactHDI') = 1, MAX('FactHDI'[value])), KEEPFILTERS('FactHDI'[indicator_code] = \"IPM\"))",
+            "formatString": "#,0.00",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "IPM 2024",
+            "expression": "CALCULATE(IF(COUNTROWS('FactHDI') = 1, MAX('FactHDI'[value])), KEEPFILTERS('FactHDI'[indicator_code] = \"IPM\"), KEEPFILTERS('FactHDI'[Periode] = \"2024\"), KEEPFILTERS('DimRegion'[Tingkat] = \"Province\"))",
+            "formatString": "#,0.00",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "IPM 2025",
+            "expression": "CALCULATE(IF(COUNTROWS('FactHDI') = 1, MAX('FactHDI'[value])), KEEPFILTERS('FactHDI'[indicator_code] = \"IPM\"), KEEPFILTERS('FactHDI'[Periode] = \"2025\"), KEEPFILTERS('DimRegion'[Tingkat] = \"Province\"))",
+            "formatString": "#,0.00",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "Kartu IPM 2025",
+            "expression": "CALCULATE(IF(COUNTROWS('FactHDI') = 1, MAX('FactHDI'[value])), KEEPFILTERS('FactHDI'[indicator_code] = \"IPM\"), KEEPFILTERS('FactHDI'[Periode] = \"2025\"), KEEPFILTERS('DimRegion'[region_code] =\n            IF(ISCROSSFILTERED('DimRegion'[region_code]),\n               SELECTEDVALUE('DimRegion'[region_code]), \"0000000\")))",
+            "formatString": "#,0.00",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "Jumlah provinsi",
+            "expression": "COUNTROWS(FILTER(\n        VALUES('DimRegion'[region_code]), NOT ISBLANK([IPM 2025]) &&\n        NOT ISBLANK([Kemiskinan 2025-09])))",
+            "formatString": "0"
+          }
+        ]
+      },
+      {
+        "name": "FactPDRB",
+        "columns": [
+          {
+            "name": "region_code",
+            "sourceColumn": "region_code",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Periode",
+            "sourceColumn": "Periode",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "Tahun",
+            "sourceColumn": "Tahun",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "indicator_code",
+            "sourceColumn": "indicator_code",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "value",
+            "sourceColumn": "value",
+            "dataType": "double",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Satuan",
+            "sourceColumn": "Satuan",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Sumber",
+            "sourceColumn": "Sumber",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "revision",
+            "sourceColumn": "revision",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "price_basis",
+            "sourceColumn": "price_basis",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "sector",
+            "sourceColumn": "sector",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactPDRB",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Snapshot = Binary.FromText(\"cmVnaW9uX2NvZGUsb2JzZXJ2YXRpb25fcGVyaW9kLHllYXIsaW5kaWNhdG9yX2NvZGUsdmFsdWUsdW5pdCxzb3VyY2VfaWQscmV2aXNpb24scHJpY2VfYmFzaXMsc2VjdG9yCjExMDAwMDAsMjAyNCwyMDI0LEFESEIsMjQzMjAyLjE1LG1pbGlhciBydXBpYWgsQURIQl8yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhCLFRPVEFMCjEyMDAwMDAsMjAyNCwyMDI0LEFESEIsMTE0NjkxOS43NixtaWxpYXIgcnVwaWFoLEFESEJfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURIQixUT1RBTAoxMzAwMDAwLDIwMjQsMjAyNCxBREhCLDMzMzE0NS44NCxtaWxpYXIgcnVwaWFoLEFESEJfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURIQixUT1RBTAoxNDAwMDAwLDIwMjQsMjAyNCxBREhCLDExMTI0ODEuNjIsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEIsVE9UQUwKMTUwMDAwMCwyMDI0LDIwMjQsQURIQiwzMjMxNzQuMzMsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEIsVE9UQUwKMTYwMDAwMCwyMDI0LDIwMjQsQURIQiw2NjM5NjEuNzIsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEIsVE9UQUwKMTcwMDAwMCwyMDI0LDIwMjQsQURIQiwxMDM5OTEuOTMsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEIsVE9UQUwKMTgwMDAwMCwyMDI0LDIwMjQsQURIQiw0ODQwNDIuNTIsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEIsVE9UQUwKMTkwMDAwMCwyMDI0LDIwMjQsQURIQiwxMDc1MDMuMTgsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEIsVE9UQUwKMjEwMDAwMCwyMDI0LDIwMjQsQURIQiwzNTI0MzYuNDMsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEIsVE9UQUwKMzEwMDAwMCwyMDI0LDIwMjQsQURIQiwzNjc5NzA4LjcyLG1pbGlhciBydXBpYWgsQURIQl8yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhCLFRPVEFMCjMyMDAwMDAsMjAyNCwyMDI0LEFESEIsMjgyMzQ1MS43OSxtaWxpYXIgcnVwaWFoLEFESEJfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURIQixUT1RBTAozMzAwMDAwLDIwMjQsMjAyNCxBREhCLDE4MTc3MTAuODIsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEIsVE9UQUwKMzQwMDAwMCwyMDI0LDIwMjQsQURIQiwxOTM1NjEuOTQsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEIsVE9UQUwKMzUwMDAwMCwyMDI0LDIwMjQsQURIQiwzMTY4Mjk1LjU4LG1pbGlhciBydXBpYWgsQURIQl8yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhCLFRPVEFMCjM2MDAwMDAsMjAyNCwyMDI0LEFESEIsODczNjI2LjI1LG1pbGlhciBydXBpYWgsQURIQl8yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhCLFRPVEFMCjUxMDAwMDAsMjAyNCwyMDI0LEFESEIsMjk4NDM5LjU2LG1pbGlhciBydXBpYWgsQURIQl8yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhCLFRPVEFMCjUyMDAwMDAsMjAyNCwyMDI0LEFESEIsMTgyMjY1LjYyLG1pbGlhciBydXBpYWgsQURIQl8yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhCLFRPVEFMCjUzMDAwMDAsMjAyNCwyMDI0LEFESEIsMTM3NDU4LjQ4LG1pbGlhciBydXBpYWgsQURIQl8yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhCLFRPVEFMCjYxMDAwMDAsMjAyNCwyMDI0LEFESEIsMzAwMTY2Ljg5LG1pbGlhciBydXBpYWgsQURIQl8yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhCLFRPVEFMCjYyMDAwMDAsMjAyNCwyMDI0LEFESEIsMjIyODY0LjUwLG1pbGlhciBydXBpYWgsQURIQl8yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhCLFRPVEFMCjYzMDAwMDAsMjAyNCwyMDI0LEFESEIsMjg2ODQwLjA2LG1pbGlhciBydXBpYWgsQURIQl8yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhCLFRPVEFMCjY0MDAwMDAsMjAyNCwyMDI0LEFESEIsODU4MTkzLjcxLG1pbGlhciBydXBpYWgsQURIQl8yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhCLFRPVEFMCjY1MDAwMDAsMjAyNCwyMDI0LEFESEIsMTQ2OTc2LjcwLG1pbGlhciBydXBpYWgsQURIQl8yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhCLFRPVEFMCjcxMDAwMDAsMjAyNCwyMDI0LEFESEIsMTg3Mzc0LjI5LG1pbGlhciBydXBpYWgsQURIQl8yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhCLFRPVEFMCjcyMDAwMDAsMjAyNCwyMDI0LEFESEIsMzc2OTUwLjMyLG1pbGlhciBydXBpYWgsQURIQl8yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhCLFRPVEFMCjczMDAwMDAsMjAyNCwyMDI0LEFESEIsNjk2MjUyLjc2LG1pbGlhciBydXBpYWgsQURIQl8yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhCLFRPVEFMCjc0MDAwMDAsMjAyNCwyMDI0LEFESEIsMTg5NDgxLjc1LG1pbGlhciBydXBpYWgsQURIQl8yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhCLFRPVEFMCjc1MDAwMDAsMjAyNCwyMDI0LEFESEIsNTQ1NTkuNjUsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEIsVE9UQUwKNzYwMDAwMCwyMDI0LDIwMjQsQURIQiw2NDIxNC42NSxtaWxpYXIgcnVwaWFoLEFESEJfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURIQixUT1RBTAo4MTAwMDAwLDIwMjQsMjAyNCxBREhCLDYyNjQ3LjUxLG1pbGlhciBydXBpYWgsQURIQl8yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhCLFRPVEFMCjgyMDAwMDAsMjAyNCwyMDI0LEFESEIsOTY5NDkuNDUsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEIsVE9UQUwKOTEwMDAwMCwyMDI0LDIwMjQsQURIQiw3NjE3Ny40OCxtaWxpYXIgcnVwaWFoLEFESEJfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURIQixUT1RBTAo5MjAwMDAwLDIwMjQsMjAyNCxBREhCLDM3MDQwLjM0LG1pbGlhciBydXBpYWgsQURIQl8yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhCLFRPVEFMCjk0MDAwMDAsMjAyNCwyMDI0LEFESEIsODU5MTQuMzMsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEIsVE9UQUwKOTUwMDAwMCwyMDI0LDIwMjQsQURIQiwzMzQwMy42NCxtaWxpYXIgcnVwaWFoLEFESEJfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURIQixUT1RBTAo5NjAwMDAwLDIwMjQsMjAyNCxBREhCLDE3NDk0Mi45NSxtaWxpYXIgcnVwaWFoLEFESEJfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURIQixUT1RBTAo5NzAwMDAwLDIwMjQsMjAyNCxBREhCLDI2NTYxLjQzLG1pbGlhciBydXBpYWgsQURIQl8yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhCLFRPVEFMCjExMDAwMDAsMjAyNSwyMDI1LEFESEIsMjU3NTAyLjQzLG1pbGlhciBydXBpYWgsQURIQl8yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURIQixUT1RBTAoxMjAwMDAwLDIwMjUsMjAyNSxBREhCLDEyMzYxOTMuNTcsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhCLFRPVEFMCjEzMDAwMDAsMjAyNSwyMDI1LEFESEIsMzUyMTg5LjQwLG1pbGlhciBydXBpYWgsQURIQl8yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURIQixUT1RBTAoxNDAwMDAwLDIwMjUsMjAyNSxBREhCLDEyMDEzODMuNzYsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhCLFRPVEFMCjE1MDAwMDAsMjAyNSwyMDI1LEFESEIsMzQ5NjYyLjYwLG1pbGlhciBydXBpYWgsQURIQl8yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURIQixUT1RBTAoxNjAwMDAwLDIwMjUsMjAyNSxBREhCLDcyMDIwNS4yMixtaWxpYXIgcnVwaWFoLEFESEJfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEIsVE9UQUwKMTcwMDAwMCwyMDI1LDIwMjUsQURIQiwxMTE4MjkuNDIsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhCLFRPVEFMCjE4MDAwMDAsMjAyNSwyMDI1LEFESEIsNTIzODQ2LjU0LG1pbGlhciBydXBpYWgsQURIQl8yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURIQixUT1RBTAoxOTAwMDAwLDIwMjUsMjAyNSxBREhCLDExNjgxMS43NSxtaWxpYXIgcnVwaWFoLEFESEJfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEIsVE9UQUwKMjEwMDAwMCwyMDI1LDIwMjUsQURIQiwzODE3MjkuODgsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhCLFRPVEFMCjMxMDAwMDAsMjAyNSwyMDI1LEFESEIsMzkyNjE1My4zMCxtaWxpYXIgcnVwaWFoLEFESEJfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEIsVE9UQUwKMzIwMDAwMCwyMDI1LDIwMjUsQURIQiwzMDM4NjY3Ljk1LG1pbGlhciBydXBpYWgsQURIQl8yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURIQixUT1RBTAozMzAwMDAwLDIwMjUsMjAyNSxBREhCLDE5NDMxODcuNjYsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhCLFRPVEFMCjM0MDAwMDAsMjAyNSwyMDI1LEFESEIsMjA4MTMzLjgwLG1pbGlhciBydXBpYWgsQURIQl8yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURIQixUT1RBTAozNTAwMDAwLDIwMjUsMjAyNSxBREhCLDM0MDMxNjYuODUsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhCLFRPVEFMCjM2MDAwMDAsMjAyNSwyMDI1LEFESEIsOTM2MjAzLjk4LG1pbGlhciBydXBpYWgsQURIQl8yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURIQixUT1RBTAo1MTAwMDAwLDIwMjUsMjAyNSxBREhCLDMyNDE0OC45NCxtaWxpYXIgcnVwaWFoLEFESEJfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEIsVE9UQUwKNTIwMDAwMCwyMDI1LDIwMjUsQURIQiwxOTI5NTEuNTQsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhCLFRPVEFMCjUzMDAwMDAsMjAyNSwyMDI1LEFESEIsMTQ4MzczLjM4LG1pbGlhciBydXBpYWgsQURIQl8yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURIQixUT1RBTAo2MTAwMDAwLDIwMjUsMjAyNSxBREhCLDMyODU2OS41MSxtaWxpYXIgcnVwaWFoLEFESEJfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEIsVE9UQUwKNjIwMDAwMCwyMDI1LDIwMjUsQURIQiwyNDEwNTUuNzAsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhCLFRPVEFMCjYzMDAwMDAsMjAyNSwyMDI1LEFESEIsMzA1MTI2LjkzLG1pbGlhciBydXBpYWgsQURIQl8yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURIQixUT1RBTAo2NDAwMDAwLDIwMjUsMjAyNSxBREhCLDg4OTA3Mi41NSxtaWxpYXIgcnVwaWFoLEFESEJfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEIsVE9UQUwKNjUwMDAwMCwyMDI1LDIwMjUsQURIQiwxNTYwMjUuNzQsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhCLFRPVEFMCjcxMDAwMDAsMjAyNSwyMDI1LEFESEIsMjA0NzQ3LjE0LG1pbGlhciBydXBpYWgsQURIQl8yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURIQixUT1RBTAo3MjAwMDAwLDIwMjUsMjAyNSxBREhCLDQxNTQ3Ny4yMixtaWxpYXIgcnVwaWFoLEFESEJfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEIsVE9UQUwKNzMwMDAwMCwyMDI1LDIwMjUsQURIQiw3NTMwNzcuMTYsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhCLFRPVEFMCjc0MDAwMDAsMjAyNSwyMDI1LEFESEIsMjA0MzMzLjU3LG1pbGlhciBydXBpYWgsQURIQl8yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURIQixUT1RBTAo3NTAwMDAwLDIwMjUsMjAyNSxBREhCLDU4OTc3LjUxLG1pbGlhciBydXBpYWgsQURIQl8yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURIQixUT1RBTAo3NjAwMDAwLDIwMjUsMjAyNSxBREhCLDcxMTYyLjQ0LG1pbGlhciBydXBpYWgsQURIQl8yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURIQixUT1RBTAo4MTAwMDAwLDIwMjUsMjAyNSxBREhCLDY2MzEzLjEyLG1pbGlhciBydXBpYWgsQURIQl8yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURIQixUT1RBTAo4MjAwMDAwLDIwMjUsMjAyNSxBREhCLDEzMzYyMC4zMixtaWxpYXIgcnVwaWFoLEFESEJfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEIsVE9UQUwKOTEwMDAwMCwyMDI1LDIwMjUsQURIQiw4MTgwNy41NyxtaWxpYXIgcnVwaWFoLEFESEJfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEIsVE9UQUwKOTIwMDAwMCwyMDI1LDIwMjUsQURIQiwzOTIxOS42NCxtaWxpYXIgcnVwaWFoLEFESEJfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEIsVE9UQUwKOTQwMDAwMCwyMDI1LDIwMjUsQURIQiw5MDUxMy4xOCxtaWxpYXIgcnVwaWFoLEFESEJfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEIsVE9UQUwKOTUwMDAwMCwyMDI1LDIwMjUsQURIQiwzNTY4Ny44NixtaWxpYXIgcnVwaWFoLEFESEJfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEIsVE9UQUwKOTYwMDAwMCwyMDI1LDIwMjUsQURIQiwxNjA1MTkuMTUsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhCLFRPVEFMCjk3MDAwMDAsMjAyNSwyMDI1LEFESEIsMjgzNzcuNzcsbWlsaWFyIHJ1cGlhaCxBREhCXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhCLFRPVEFMCjExMDAwMDAsMjAyNCwyMDI0LEFESEssMTUzNzgwLjQ5LG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKMTIwMDAwMCwyMDI0LDIwMjQsQURISyw2MzI1MzQuNzMsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAoxMzAwMDAwLDIwMjQsMjAyNCxBREhLLDE5OTQxOS45NixtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjE0MDAwMDAsMjAyNCwyMDI0LEFESEssNTcxMjMzLjU5LG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKMTUwMDAwMCwyMDI0LDIwMjQsQURISywxNzY4NjguNDQsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAoxNjAwMDAwLDIwMjQsMjAyNCxBREhLLDM3OTExOS42MyxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjE3MDAwMDAsMjAyNCwyMDI0LEFESEssNTQ0NTQuNjUsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAoxODAwMDAwLDIwMjQsMjAyNCxBREhLLDI4MTU1Ny4yMyxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjE5MDAwMDAsMjAyNCwyMDI0LEFESEssNjA4MDEuODgsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAoyMTAwMDAwLDIwMjQsMjAyNCxBREhLLDIwOTkzOS4wNyxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjMxMDAwMDAsMjAyNCwyMDI0LEFESEssMjE1MTE5OC43NixtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjMyMDAwMDAsMjAyNCwyMDI0LEFESEssMTc1MjEyNC4yMCxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjMzMDAwMDAsMjAyNCwyMDI0LEFESEssMTE1Njk5OC44OCxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjM0MDAwMDAsMjAyNCwyMDI0LEFESEssMTI0NTkwLjQ1LG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKMzUwMDAwMCwyMDI0LDIwMjQsQURISywxOTM1ODEwLjE1LG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKMzYwMDAwMCwyMDI0LDIwMjQsQURISyw1MzE3MzUuMjUsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAo1MTAwMDAwLDIwMjQsMjAyNCxBREhLLDE2ODE5OC42OCxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjUyMDAwMDAsMjAyNCwyMDI0LEFESEssMTA5NDE1LjI1LG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKNTMwMDAwMCwyMDI0LDIwMjQsQURISyw3ODE2MS41OSxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjYxMDAwMDAsMjAyNCwyMDI0LEFESEssMTYyNTc0LjQ3LG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKNjIwMDAwMCwyMDI0LDIwMjQsQURISywxMTg2ODIuMzIsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAo2MzAwMDAwLDIwMjQsMjAyNCxBREhLLDE1Njc2OS45NCxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjY0MDAwMDAsMjAyNCwyMDI0LEFESEssNTcwODI0LjAxLG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKNjUwMDAwMCwyMDI0LDIwMjQsQURISyw3MzEzNC40MSxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjcxMDAwMDAsMjAyNCwyMDI0LEFESEssMTA3NTc1LjAxLG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKNzIwMDAwMCwyMDI0LDIwMjQsQURISywyMTIyODEuNTQsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAo3MzAwMDAwLDIwMjQsMjAyNCxBREhLLDM5NjE0MS43NCxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjc0MDAwMDAsMjAyNCwyMDI0LEFESEssMTEzOTg5LjQ5LG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKNzUwMDAwMCwyMDI0LDIwMjQsQURISywzMjk1MS45NCxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjc2MDAwMDAsMjAyNCwyMDI0LEFESEssMzcwODguNzQsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAo4MTAwMDAwLDIwMjQsMjAyNCxBREhLLDM3MjEwLjA2LG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKODIwMDAwMCwyMDI0LDIwMjQsQURISyw1NTc0MC45NSxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjkxMDAwMDAsMjAyNCwyMDI0LEFESEssNDk0ODYuMjMsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAo5MjAwMDAwLDIwMjQsMjAyNCxBREhLLDI0ODczLjcyLG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI0LEFuZ2thIHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKOTQwMDAwMCwyMDI0LDIwMjQsQURISyw1MTU4Ny4xNixtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjk1MDAwMDAsMjAyNCwyMDI0LEFESEssMTkwNjEuNTEsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAo5NjAwMDAwLDIwMjQsMjAyNCxBREhLLDEwNTQ3Mi40OCxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNCxBbmdrYSBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjk3MDAwMDAsMjAyNCwyMDI0LEFESEssMTM3OTguNzQsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjQsQW5na2Egc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAoxMTAwMDAwLDIwMjUsMjAyNSxBREhLLDE1ODM0MC4zOSxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAoxMjAwMDAwLDIwMjUsMjAyNSxBREhLLDY2MTIwNC4xOCxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAoxMzAwMDAwLDIwMjUsMjAyNSxBREhLLDIwNjEzNy44OCxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAoxNDAwMDAwLDIwMjUsMjAyNSxBREhLLDU5ODYxMC40NSxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAoxNTAwMDAwLDIwMjUsMjAyNSxBREhLLDE4NTU4Mi4yMSxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAoxNjAwMDAwLDIwMjUsMjAyNSxBREhLLDM5OTM4NS44MSxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAoxNzAwMDAwLDIwMjUsMjAyNSxBREhLLDU3MDY2LjgxLG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjE4MDAwMDAsMjAyNSwyMDI1LEFESEssMjk2NDIwLjY1LG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjE5MDAwMDAsMjAyNSwyMDI1LEFESEssNjMyOTEuMTcsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKMjEwMDAwMCwyMDI1LDIwMjUsQURISywyMjQ1MDQuNzIsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKMzEwMDAwMCwyMDI1LDIwMjUsQURISywyMjYzMjM3LjA0LG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjMyMDAwMDAsMjAyNSwyMDI1LEFESEssMTg0NTMxNi43NCxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAozMzAwMDAwLDIwMjUsMjAyNSxBREhLLDEyMTkxNDguNjAsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKMzQwMDAwMCwyMDI1LDIwMjUsQURISywxMzE0MzUuOTQsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKMzUwMDAwMCwyMDI1LDIwMjUsQURISywyMDM4OTYxLjYzLG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjM2MDAwMDAsMjAyNSwyMDI1LEFESEssNTYwMjcwLjg3LG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjUxMDAwMDAsMjAyNSwyMDI1LEFESEssMTc3OTkyLjk1LG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjUyMDAwMDAsMjAyNSwyMDI1LEFESEssMTEyOTM5LjA0LG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjUzMDAwMDAsMjAyNSwyMDI1LEFESEssODIxNzYuNTAsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKNjEwMDAwMCwyMDI1LDIwMjUsQURISywxNzEzMzAuNjgsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKNjIwMDAwMCwyMDI1LDIwMjUsQURISywxMjQzNzguODEsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKNjMwMDAwMCwyMDI1LDIwMjUsQURISywxNjQ5NTguMzEsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKNjQwMDAwMCwyMDI1LDIwMjUsQURISyw1OTY2NjAuNjQsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKNjUwMDAwMCwyMDI1LDIwMjUsQURISyw3NjQ2OC44OSxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAo3MTAwMDAwLDIwMjUsMjAyNSxBREhLLDExMzY1OS40MyxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAo3MjAwMDAwLDIwMjUsMjAyNSxBREhLLDIzMDI2NS4yMixtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAo3MzAwMDAwLDIwMjUsMjAyNSxBREhLLDQxNzYzMy45NCxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAo3NDAwMDAwLDIwMjUsMjAyNSxBREhLLDEyMDU5MC4yMSxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAo3NTAwMDAwLDIwMjUsMjAyNSxBREhLLDM0ODM0LjQ3LG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjc2MDAwMDAsMjAyNSwyMDI1LEFESEssMzkwNzUuNzEsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKODEwMDAwMCwyMDI1LDIwMjUsQURISywzODkwNi4wNSxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAo4MjAwMDAwLDIwMjUsMjAyNSxBREhLLDc0NzkwLjI3LG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjkxMDAwMDAsMjAyNSwyMDI1LEFESEssNTI2ODMuMzksbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKOTIwMDAwMCwyMDI1LDIwMjUsQURISywyNTg3NS4yNCxtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAo5NDAwMDAwLDIwMjUsMjAyNSxBREhLLDUzNjM0LjY1LG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCjk1MDAwMDAsMjAyNSwyMDI1LEFESEssMTk3MDYuNzYsbWlsaWFyIHJ1cGlhaCAoaGFyZ2Ega29uc3RhbiAyMDEwKSxBREhLXzIwMjUsQW5na2Egc2FuZ2F0IHNlbWVudGFyYSxBREhLIDIwMTAsVE9UQUwKOTYwMDAwMCwyMDI1LDIwMjUsQURISyw4MjQ3NS4zMixtaWxpYXIgcnVwaWFoIChoYXJnYSBrb25zdGFuIDIwMTApLEFESEtfMjAyNSxBbmdrYSBzYW5nYXQgc2VtZW50YXJhLEFESEsgMjAxMCxUT1RBTAo5NzAwMDAwLDIwMjUsMjAyNSxBREhLLDE0MzE1LjU3LG1pbGlhciBydXBpYWggKGhhcmdhIGtvbnN0YW4gMjAxMCksQURIS18yMDI1LEFuZ2thIHNhbmdhdCBzZW1lbnRhcmEsQURISyAyMDEwLFRPVEFMCg==\", BinaryEncoding.Base64),",
+                "    Rows = Csv.Document(Snapshot, [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Rows, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"region_code\", type text}, {\"observation_period\", type text}, {\"year\", Int64.Type}, {\"indicator_code\", type text}, {\"value\", type number}, {\"unit\", type text}, {\"source_id\", type text}, {\"revision\", type text}, {\"price_basis\", type text}, {\"sector\", type text}}, \"en-US\")",
+                "in",
+                "    Table.RenameColumns(Typed, {{\"observation_period\", \"Periode\"}, {\"year\", \"Tahun\"}, {\"unit\", \"Satuan\"}, {\"source_id\", \"Sumber\"}})"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "PDRB ADHB",
+            "expression": "CALCULATE(IF(COUNTROWS('FactPDRB') = 1, MAX('FactPDRB'[value])), KEEPFILTERS('FactPDRB'[indicator_code] = \"ADHB\"))",
+            "formatString": "#,0.00",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "PDRB ADHB 2024",
+            "expression": "CALCULATE(IF(COUNTROWS('FactPDRB') = 1, MAX('FactPDRB'[value])), KEEPFILTERS('FactPDRB'[indicator_code] = \"ADHB\"), KEEPFILTERS('FactPDRB'[Periode] = \"2024\"))",
+            "formatString": "#,0.00",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "PDRB ADHB 2025",
+            "expression": "CALCULATE(IF(COUNTROWS('FactPDRB') = 1, MAX('FactPDRB'[value])), KEEPFILTERS('FactPDRB'[indicator_code] = \"ADHB\"), KEEPFILTERS('FactPDRB'[Periode] = \"2025\"))",
+            "formatString": "#,0.00",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "PDRB ADHK 2010",
+            "expression": "CALCULATE(IF(COUNTROWS('FactPDRB') = 1, MAX('FactPDRB'[value])), KEEPFILTERS('FactPDRB'[indicator_code] = \"ADHK\"))",
+            "formatString": "#,0.00",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "PDRB ADHK 2010 2024",
+            "expression": "CALCULATE(IF(COUNTROWS('FactPDRB') = 1, MAX('FactPDRB'[value])), KEEPFILTERS('FactPDRB'[indicator_code] = \"ADHK\"), KEEPFILTERS('FactPDRB'[Periode] = \"2024\"))",
+            "formatString": "#,0.00",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "PDRB ADHK 2010 2025",
+            "expression": "CALCULATE(IF(COUNTROWS('FactPDRB') = 1, MAX('FactPDRB'[value])), KEEPFILTERS('FactPDRB'[indicator_code] = \"ADHK\"), KEEPFILTERS('FactPDRB'[Periode] = \"2025\"))",
+            "formatString": "#,0.00",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "Peringkat",
+            "expression": "IF(NOT ISBLANK([PDRB ADHB 2025]),\n        RANKX(FILTER(ALLSELECTED('DimRegion'[Wilayah]), NOT ISBLANK([PDRB ADHB 2025])),\n        [PDRB ADHB 2025], , DESC, DENSE))",
+            "formatString": "0"
+          },
+          {
+            "name": "Profil ekonomi",
+            "expression": "IF(\n        ISBLANK([PDRB ADHB 2025]), \"38 provinsi   /   Pilih satu provinsi untuk melihat PDRB ADHB 2025\",\n        SELECTEDVALUE('DimRegion'[Wilayah]) & \"    /    PDRB ADHB 2025    Rp \" &\n        FORMAT([PDRB ADHB 2025], \"#,0.00\") & \" miliar **\")"
+          }
+        ]
+      },
+      {
+        "name": "FactPoverty",
+        "columns": [
+          {
+            "name": "region_code",
+            "sourceColumn": "region_code",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Periode",
+            "sourceColumn": "Periode",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "Tahun",
+            "sourceColumn": "Tahun",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "indicator_code",
+            "sourceColumn": "indicator_code",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "value",
+            "sourceColumn": "value",
+            "dataType": "double",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Satuan",
+            "sourceColumn": "Satuan",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Sumber",
+            "sourceColumn": "Sumber",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "revision",
+            "sourceColumn": "revision",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactPoverty",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Snapshot = Binary.FromText(\"cmVnaW9uX2NvZGUsb2JzZXJ2YXRpb25fcGVyaW9kLHllYXIsaW5kaWNhdG9yX2NvZGUsdmFsdWUsdW5pdCxzb3VyY2VfaWQscmV2aXNpb24KMTEwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX0NPVU5ULDcwNC42OSxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAoxMTAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfUkFURSwxMi4zMyxwZXJzZW4sUE9WX1JBVEVfMjAyNSwKMTEwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX0NPVU5ULDcwMy4zMyxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAoxMTAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfUkFURSwxMi4yMixwZXJzZW4sUE9WX1JBVEVfMjAyNSwKMTIwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX0NPVU5ULDExNDAuMjUscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKMTIwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX1JBVEUsNy4zNixwZXJzZW4sUE9WX1JBVEVfMjAyNSwKMTIwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX0NPVU5ULDExMjguMDYscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKMTIwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX1JBVEUsNy4yNCxwZXJzZW4sUE9WX1JBVEVfMjAyNSwKMTMwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX0NPVU5ULDMxMi4zNSxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAoxMzAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfUkFURSw1LjM1LHBlcnNlbixQT1ZfUkFURV8yMDI1LAoxMzAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsMzEyLjMwLHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjEzMDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9SQVRFLDUuMzEscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjE0MDAwMDAsMjAyNS0wMywyMDI1LFBPVl9DT1VOVCw0NjAuOTYscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKMTQwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX1JBVEUsNi4xNixwZXJzZW4sUE9WX1JBVEVfMjAyNSwKMTQwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX0NPVU5ULDQ3NS41NyxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAoxNDAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfUkFURSw2LjMwLHBlcnNlbixQT1ZfUkFURV8yMDI1LAoxNTAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfQ09VTlQsMjcwLjk0LHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjE1MDAwMDAsMjAyNS0wMywyMDI1LFBPVl9SQVRFLDcuMTkscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjE1MDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9DT1VOVCwyNjEuMjUscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKMTUwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX1JBVEUsNi44OSxwZXJzZW4sUE9WX1JBVEVfMjAyNSwKMTYwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX0NPVU5ULDkxOS42MCxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAoxNjAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfUkFURSwxMC4xNSxwZXJzZW4sUE9WX1JBVEVfMjAyNSwKMTYwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX0NPVU5ULDg5OC4yNCxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAoxNjAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfUkFURSw5Ljg1LHBlcnNlbixQT1ZfUkFURV8yMDI1LAoxNzAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfQ09VTlQsMjUyLjk3LHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjE3MDAwMDAsMjAyNS0wMywyMDI1LFBPVl9SQVRFLDEyLjA4LHBlcnNlbixQT1ZfUkFURV8yMDI1LAoxNzAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsMjUwLjE5LHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjE3MDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9SQVRFLDExLjg4LHBlcnNlbixQT1ZfUkFURV8yMDI1LAoxODAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfQ09VTlQsODg3LjAyLHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjE4MDAwMDAsMjAyNS0wMywyMDI1LFBPVl9SQVRFLDEwLjAwLHBlcnNlbixQT1ZfUkFURV8yMDI1LAoxODAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsODYwLjEzLHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjE4MDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9SQVRFLDkuNjYscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjE5MDAwMDAsMjAyNS0wMywyMDI1LFBPVl9DT1VOVCw3Ny43MSxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAoxOTAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfUkFURSw1LjAwLHBlcnNlbixQT1ZfUkFURV8yMDI1LAoxOTAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsNzQuNjUscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKMTkwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX1JBVEUsNC43NyxwZXJzZW4sUE9WX1JBVEVfMjAyNSwKMjEwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX0NPVU5ULDExNy4yOCxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAoyMTAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfUkFURSw0LjQ0LHBlcnNlbixQT1ZfUkFURV8yMDI1LAoyMTAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsMTE0LjU1LHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjIxMDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9SQVRFLDQuMjYscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjMxMDAwMDAsMjAyNS0wMywyMDI1LFBPVl9DT1VOVCw0NjQuODcscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKMzEwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX1JBVEUsNC4yOCxwZXJzZW4sUE9WX1JBVEVfMjAyNSwKMzEwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX0NPVU5ULDQzOS4xMixyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAozMTAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfUkFURSw0LjAzLHBlcnNlbixQT1ZfUkFURV8yMDI1LAozMjAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfQ09VTlQsMzY1NC43NCxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAozMjAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfUkFURSw3LjAyLHBlcnNlbixQT1ZfUkFURV8yMDI1LAozMjAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsMzU1MC43MSxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAozMjAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfUkFURSw2Ljc4LHBlcnNlbixQT1ZfUkFURV8yMDI1LAozMzAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfQ09VTlQsMzM2Ni42OSxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAozMzAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfUkFURSw5LjQ4LHBlcnNlbixQT1ZfUkFURV8yMDI1LAozMzAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsMzM0NC44MixyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAozMzAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfUkFURSw5LjM5LHBlcnNlbixQT1ZfUkFURV8yMDI1LAozNDAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfQ09VTlQsNDI1LjgyLHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjM0MDAwMDAsMjAyNS0wMywyMDI1LFBPVl9SQVRFLDEwLjIzLHBlcnNlbixQT1ZfUkFURV8yMDI1LAozNDAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsNDIyLjc5LHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjM0MDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9SQVRFLDEwLjA4LHBlcnNlbixQT1ZfUkFURV8yMDI1LAozNTAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfQ09VTlQsMzg3NS44OCxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAozNTAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfUkFURSw5LjUwLHBlcnNlbixQT1ZfUkFURV8yMDI1LAozNTAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsMzgwNC4yOSxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAozNTAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfUkFURSw5LjMwLHBlcnNlbixQT1ZfUkFURV8yMDI1LAozNjAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfQ09VTlQsNzcyLjc4LHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjM2MDAwMDAsMjAyNS0wMywyMDI1LFBPVl9SQVRFLDUuNjMscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjM2MDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9DT1VOVCw3NjAuODUscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKMzYwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX1JBVEUsNS41MSxwZXJzZW4sUE9WX1JBVEVfMjAyNSwKNTEwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX0NPVU5ULDE3My4yNCxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAo1MTAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfUkFURSwzLjcyLHBlcnNlbixQT1ZfUkFURV8yMDI1LAo1MTAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsMTYwLjA5LHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjUxMDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9SQVRFLDMuNDIscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjUyMDAwMDAsMjAyNS0wMywyMDI1LFBPVl9DT1VOVCw2NTQuNTcscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKNTIwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX1JBVEUsMTEuNzgscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjUyMDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9DT1VOVCw2MzcuMTgscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKNTIwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX1JBVEUsMTEuMzgscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjUzMDAwMDAsMjAyNS0wMywyMDI1LFBPVl9DT1VOVCwxMDg4Ljc4LHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjUzMDAwMDAsMjAyNS0wMywyMDI1LFBPVl9SQVRFLDE4LjYwLHBlcnNlbixQT1ZfUkFURV8yMDI1LAo1MzAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsMTAzMS42OSxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAo1MzAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfUkFURSwxNy41MCxwZXJzZW4sUE9WX1JBVEVfMjAyNSwKNjEwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX0NPVU5ULDMzMC45NSxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAo2MTAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfUkFURSw2LjE2LHBlcnNlbixQT1ZfUkFURV8yMDI1LAo2MTAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsMzIyLjU0LHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjYxMDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9SQVRFLDUuOTcscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjYyMDAwMDAsMjAyNS0wMywyMDI1LFBPVl9DT1VOVCwxNDcuODAscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKNjIwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX1JBVEUsNS4xOSxwZXJzZW4sUE9WX1JBVEVfMjAyNSwKNjIwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX0NPVU5ULDE0MS43NSxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAo2MjAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfUkFURSw0Ljk0LHBlcnNlbixQT1ZfUkFURV8yMDI1LAo2MzAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfQ09VTlQsMTcyLjcyLHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjYzMDAwMDAsMjAyNS0wMywyMDI1LFBPVl9SQVRFLDMuODQscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjYzMDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9DT1VOVCwxNjguODEscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKNjMwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX1JBVEUsMy43MyxwZXJzZW4sUE9WX1JBVEVfMjAyNSwKNjQwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX0NPVU5ULDE5OS43MSxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAo2NDAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfUkFURSw1LjE3LHBlcnNlbixQT1ZfUkFURV8yMDI1LAo2NDAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsMjAyLjA0LHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjY0MDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9SQVRFLDUuMTkscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjY1MDAwMDAsMjAyNS0wMywyMDI1LFBPVl9DT1VOVCw0Mi41NyxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAo2NTAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfUkFURSw1LjU0LHBlcnNlbixQT1ZfUkFURV8yMDI1LAo2NTAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsNDIuNDUscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKNjUwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX1JBVEUsNS40NyxwZXJzZW4sUE9WX1JBVEVfMjAyNSwKNzEwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX0NPVU5ULDE3My44NCxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAo3MTAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfUkFURSw2LjcxLHBlcnNlbixQT1ZfUkFURV8yMDI1LAo3MTAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsMTcyLjEzLHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjcxMDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9SQVRFLDYuNjIscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjcyMDAwMDAsMjAyNS0wMywyMDI1LFBPVl9DT1VOVCwzNTYuMTkscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKNzIwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX1JBVEUsMTAuOTIscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjcyMDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9DT1VOVCwzNDUuMzgscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKNzIwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX1JBVEUsMTAuNTIscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjczMDAwMDAsMjAyNS0wMywyMDI1LFBPVl9DT1VOVCw2OTguMTMscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKNzMwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX1JBVEUsNy42MCxwZXJzZW4sUE9WX1JBVEVfMjAyNSwKNzMwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX0NPVU5ULDY4NS4xNCxyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAo3MzAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfUkFURSw3LjQzLHBlcnNlbixQT1ZfUkFURV8yMDI1LAo3NDAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfQ09VTlQsMzA0LjQzLHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjc0MDAwMDAsMjAyNS0wMywyMDI1LFBPVl9SQVRFLDEwLjU0LHBlcnNlbixQT1ZfUkFURV8yMDI1LAo3NDAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsMjk1LjMxLHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjc0MDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9SQVRFLDEwLjE0LHBlcnNlbixQT1ZfUkFURV8yMDI1LAo3NTAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfQ09VTlQsMTYyLjc0LHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjc1MDAwMDAsMjAyNS0wMywyMDI1LFBPVl9SQVRFLDEzLjI0LHBlcnNlbixQT1ZfUkFURV8yMDI1LAo3NTAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsMTU1Ljc2LHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjc1MDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9SQVRFLDEyLjYyLHBlcnNlbixQT1ZfUkFURV8yMDI1LAo3NjAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfQ09VTlQsMTUyLjMxLHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjc2MDAwMDAsMjAyNS0wMywyMDI1LFBPVl9SQVRFLDEwLjQxLHBlcnNlbixQT1ZfUkFURV8yMDI1LAo3NjAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsMTQ5Ljg4LHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjc2MDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9SQVRFLDEwLjE4LHBlcnNlbixQT1ZfUkFURV8yMDI1LAo4MTAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfQ09VTlQsMjg3Ljc2LHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjgxMDAwMDAsMjAyNS0wMywyMDI1LFBPVl9SQVRFLDE1LjM4LHBlcnNlbixQT1ZfUkFURV8yMDI1LAo4MTAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsMjg2Ljg2LHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjgxMDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9SQVRFLDE1LjI1LHBlcnNlbixQT1ZfUkFURV8yMDI1LAo4MjAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfQ09VTlQsNzcuMjcscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKODIwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX1JBVEUsNS44MSxwZXJzZW4sUE9WX1JBVEVfMjAyNSwKODIwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX0NPVU5ULDc0LjgxLHJpYnUgb3JhbmcsUE9WX0NPVU5UXzIwMjUsCjgyMDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9SQVRFLDUuNTkscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjkxMDAwMDAsMjAyNS0wMywyMDI1LFBPVl9DT1VOVCwxMDYuOTAscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKOTEwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX1JBVEUsMjAuNjYscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjkxMDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9DT1VOVCwxMDIuNDAscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKOTEwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX1JBVEUsMTkuNTgscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjkyMDAwMDAsMjAyNS0wMywyMDI1LFBPVl9DT1VOVCwxMDMuNTcscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKOTIwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX1JBVEUsMTcuOTUscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjkyMDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9DT1VOVCwxMDIuNDEscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKOTIwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX1JBVEUsMTcuNTAscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjk0MDAwMDAsMjAyNS0wMywyMDI1LFBPVl9DT1VOVCwxNzEuMzgscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKOTQwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX1JBVEUsMTkuMTYscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjk0MDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9DT1VOVCwxNjAuMjUscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKOTQwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX1JBVEUsMTcuODIscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjk1MDAwMDAsMjAyNS0wMywyMDI1LFBPVl9DT1VOVCwxMDUuNTMscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKOTUwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX1JBVEUsMTkuNzEscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjk1MDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9DT1VOVCwxMDMuOTIscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKOTUwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX1JBVEUsMTkuMjYscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjk2MDAwMDAsMjAyNS0wMywyMDI1LFBPVl9DT1VOVCwzMDIuMzEscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKOTYwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX1JBVEUsMjguOTAscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjk2MDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9DT1VOVCwzMDkuODYscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKOTYwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX1JBVEUsMjkuNDUscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjk3MDAwMDAsMjAyNS0wMywyMDI1LFBPVl9DT1VOVCwzMzcuMzIscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKOTcwMDAwMCwyMDI1LTAzLDIwMjUsUE9WX1JBVEUsMzAuMDMscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjk3MDAwMDAsMjAyNS0wOSwyMDI1LFBPVl9DT1VOVCwzMDguMTkscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKOTcwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX1JBVEUsMjcuMjEscGVyc2VuLFBPVl9SQVRFXzIwMjUsCjAwMDAwMDAsMjAyNS0wMywyMDI1LFBPVl9DT1VOVCwyMzg1NC41NixyaWJ1IG9yYW5nLFBPVl9DT1VOVF8yMDI1LAowMDAwMDAwLDIwMjUtMDMsMjAyNSxQT1ZfUkFURSw4LjQ3LHBlcnNlbixQT1ZfUkFURV8yMDI1LAowMDAwMDAwLDIwMjUtMDksMjAyNSxQT1ZfQ09VTlQsMjMzNTkuNzEscmlidSBvcmFuZyxQT1ZfQ09VTlRfMjAyNSwKMDAwMDAwMCwyMDI1LTA5LDIwMjUsUE9WX1JBVEUsOC4yNSxwZXJzZW4sUE9WX1JBVEVfMjAyNSwK\", BinaryEncoding.Base64),",
+                "    Rows = Csv.Document(Snapshot, [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Rows, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"region_code\", type text}, {\"observation_period\", type text}, {\"year\", Int64.Type}, {\"indicator_code\", type text}, {\"value\", type number}, {\"unit\", type text}, {\"source_id\", type text}, {\"revision\", type text}}, \"en-US\")",
+                "in",
+                "    Table.RenameColumns(Typed, {{\"observation_period\", \"Periode\"}, {\"year\", \"Tahun\"}, {\"unit\", \"Satuan\"}, {\"source_id\", \"Sumber\"}})"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Kemiskinan",
+            "expression": "CALCULATE(IF(COUNTROWS('FactPoverty') = 1, MAX('FactPoverty'[value])), KEEPFILTERS('FactPoverty'[indicator_code] = \"POV_RATE\"))",
+            "formatString": "#,0.00\"%\"",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "Kemiskinan 2025-03",
+            "expression": "CALCULATE(IF(COUNTROWS('FactPoverty') = 1, MAX('FactPoverty'[value])), KEEPFILTERS('FactPoverty'[indicator_code] = \"POV_RATE\"), KEEPFILTERS('FactPoverty'[Periode] = \"2025-03\"), KEEPFILTERS('DimRegion'[Tingkat] = \"Province\"))",
+            "formatString": "#,0.00\"%\"",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "Kemiskinan 2025-09",
+            "expression": "CALCULATE(IF(COUNTROWS('FactPoverty') = 1, MAX('FactPoverty'[value])), KEEPFILTERS('FactPoverty'[indicator_code] = \"POV_RATE\"), KEEPFILTERS('FactPoverty'[Periode] = \"2025-09\"), KEEPFILTERS('DimRegion'[Tingkat] = \"Province\"))",
+            "formatString": "#,0.00\"%\"",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "Kartu Kemiskinan 2025-09",
+            "expression": "CALCULATE(IF(COUNTROWS('FactPoverty') = 1, MAX('FactPoverty'[value])), KEEPFILTERS('FactPoverty'[indicator_code] = \"POV_RATE\"), KEEPFILTERS('FactPoverty'[Periode] = \"2025-09\"), KEEPFILTERS('DimRegion'[region_code] =\n            IF(ISCROSSFILTERED('DimRegion'[region_code]),\n               SELECTEDVALUE('DimRegion'[region_code]), \"0000000\")))",
+            "formatString": "#,0.00\"%\"",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "Penduduk miskin",
+            "expression": "CALCULATE(IF(COUNTROWS('FactPoverty') = 1, MAX('FactPoverty'[value])), KEEPFILTERS('FactPoverty'[indicator_code] = \"POV_COUNT\"))",
+            "formatString": "#,0.00",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "Penduduk miskin 2025-03",
+            "expression": "CALCULATE(IF(COUNTROWS('FactPoverty') = 1, MAX('FactPoverty'[value])), KEEPFILTERS('FactPoverty'[indicator_code] = \"POV_COUNT\"), KEEPFILTERS('FactPoverty'[Periode] = \"2025-03\"), KEEPFILTERS('DimRegion'[Tingkat] = \"Province\"))",
+            "formatString": "#,0.00",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "Penduduk miskin 2025-09",
+            "expression": "CALCULATE(IF(COUNTROWS('FactPoverty') = 1, MAX('FactPoverty'[value])), KEEPFILTERS('FactPoverty'[indicator_code] = \"POV_COUNT\"), KEEPFILTERS('FactPoverty'[Periode] = \"2025-09\"), KEEPFILTERS('DimRegion'[Tingkat] = \"Province\"))",
+            "formatString": "#,0.00",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "Kartu Penduduk miskin 2025-09",
+            "expression": "CALCULATE(IF(COUNTROWS('FactPoverty') = 1, MAX('FactPoverty'[value])), KEEPFILTERS('FactPoverty'[indicator_code] = \"POV_COUNT\"), KEEPFILTERS('FactPoverty'[Periode] = \"2025-09\"), KEEPFILTERS('DimRegion'[region_code] =\n            IF(ISCROSSFILTERED('DimRegion'[region_code]),\n               SELECTEDVALUE('DimRegion'[region_code]), \"0000000\")))",
+            "formatString": "#,0.00",
+            "displayFolder": "Indikator"
+          }
+        ]
+      },
+      {
+        "name": "FactUnemployment",
+        "columns": [
+          {
+            "name": "region_code",
+            "sourceColumn": "region_code",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Periode",
+            "sourceColumn": "Periode",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "Tahun",
+            "sourceColumn": "Tahun",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "indicator_code",
+            "sourceColumn": "indicator_code",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "value",
+            "sourceColumn": "value",
+            "dataType": "double",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Satuan",
+            "sourceColumn": "Satuan",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Sumber",
+            "sourceColumn": "Sumber",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "revision",
+            "sourceColumn": "revision",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "gender",
+            "sourceColumn": "gender",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactUnemployment",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Snapshot = Binary.FromText(\"cmVnaW9uX2NvZGUsb2JzZXJ2YXRpb25fcGVyaW9kLHllYXIsaW5kaWNhdG9yX2NvZGUsdmFsdWUsdW5pdCxzb3VyY2VfaWQscmV2aXNpb24sZ2VuZGVyCjExMDAwMDAsMjAyNC0wMiwyMDI0LFRQVCw1LjU2LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAoxMTAwMDAwLDIwMjQtMDgsMjAyNCxUUFQsNS43NSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMTEwMDAwMCwyMDI1LTAyLDIwMjUsVFBULDUuNTAscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjExMDAwMDAsMjAyNS0wOCwyMDI1LFRQVCw1LjY0LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAoxMTAwMDAwLDIwMjUtMTEsMjAyNSxUUFQsNS42MCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMTIwMDAwMCwyMDI0LTAyLDIwMjQsVFBULDUuMTAscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjEyMDAwMDAsMjAyNC0wOCwyMDI0LFRQVCw1LjYwLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAoxMjAwMDAwLDIwMjUtMDIsMjAyNSxUUFQsNS4wNSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMTIwMDAwMCwyMDI1LTA4LDIwMjUsVFBULDUuMzIscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjEyMDAwMDAsMjAyNS0xMSwyMDI1LFRQVCw1LjI4LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAoxMzAwMDAwLDIwMjQtMDIsMjAyNCxUUFQsNS43OSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMTMwMDAwMCwyMDI0LTA4LDIwMjQsVFBULDUuNzUscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjEzMDAwMDAsMjAyNS0wMiwyMDI1LFRQVCw1LjY5LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAoxMzAwMDAwLDIwMjUtMDgsMjAyNSxUUFQsNS42MixwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMTMwMDAwMCwyMDI1LTExLDIwMjUsVFBULDUuNTIscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjE0MDAwMDAsMjAyNC0wMiwyMDI0LFRQVCwzLjg1LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAoxNDAwMDAwLDIwMjQtMDgsMjAyNCxUUFQsMy43MCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMTQwMDAwMCwyMDI1LTAyLDIwMjUsVFBULDQuMTIscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjE0MDAwMDAsMjAyNS0wOCwyMDI1LFRQVCw0LjE2LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAoxNDAwMDAwLDIwMjUtMTEsMjAyNSxUUFQsNC4wNixwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMTUwMDAwMCwyMDI0LTAyLDIwMjQsVFBULDQuNDUscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjE1MDAwMDAsMjAyNC0wOCwyMDI0LFRQVCw0LjQ4LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAoxNTAwMDAwLDIwMjUtMDIsMjAyNSxUUFQsNC40OCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMTUwMDAwMCwyMDI1LTA4LDIwMjUsVFBULDQuMjYscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjE1MDAwMDAsMjAyNS0xMSwyMDI1LFRQVCw0LjA4LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAoxNjAwMDAwLDIwMjQtMDIsMjAyNCxUUFQsMy45NyxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMTYwMDAwMCwyMDI0LTA4LDIwMjQsVFBULDMuODYscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjE2MDAwMDAsMjAyNS0wMiwyMDI1LFRQVCwzLjg5LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAoxNjAwMDAwLDIwMjUtMDgsMjAyNSxUUFQsMy42OSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMTYwMDAwMCwyMDI1LTExLDIwMjUsVFBULDMuNTkscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjE3MDAwMDAsMjAyNC0wMiwyMDI0LFRQVCwzLjE3LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAoxNzAwMDAwLDIwMjQtMDgsMjAyNCxUUFQsMy4xMSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMTcwMDAwMCwyMDI1LTAyLDIwMjUsVFBULDMuMjQscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjE3MDAwMDAsMjAyNS0wOCwyMDI1LFRQVCwzLjQxLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAoxNzAwMDAwLDIwMjUtMTEsMjAyNSxUUFQsMy4zNyxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMTgwMDAwMCwyMDI0LTAyLDIwMjQsVFBULDQuMTIscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjE4MDAwMDAsMjAyNC0wOCwyMDI0LFRQVCw0LjE5LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAoxODAwMDAwLDIwMjUtMDIsMjAyNSxUUFQsNC4wNyxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMTgwMDAwMCwyMDI1LTA4LDIwMjUsVFBULDQuMjEscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjE4MDAwMDAsMjAyNS0xMSwyMDI1LFRQVCw0LjE0LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAoxOTAwMDAwLDIwMjQtMDIsMjAyNCxUUFQsMy44NSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMTkwMDAwMCwyMDI0LTA4LDIwMjQsVFBULDQuNjMscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjE5MDAwMDAsMjAyNS0wMiwyMDI1LFRQVCw0LjE3LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAoxOTAwMDAwLDIwMjUtMDgsMjAyNSxUUFQsNC40NSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMTkwMDAwMCwyMDI1LTExLDIwMjUsVFBULDQuMzAscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjIxMDAwMDAsMjAyNC0wMiwyMDI0LFRQVCw2Ljk0LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAoyMTAwMDAwLDIwMjQtMDgsMjAyNCxUUFQsNi4zOSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMjEwMDAwMCwyMDI1LTAyLDIwMjUsVFBULDYuODkscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjIxMDAwMDAsMjAyNS0wOCwyMDI1LFRQVCw2LjQ1LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAoyMTAwMDAwLDIwMjUtMTEsMjAyNSxUUFQsNi4zNSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMzEwMDAwMCwyMDI0LTAyLDIwMjQsVFBULDYuMDMscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjMxMDAwMDAsMjAyNC0wOCwyMDI0LFRQVCw2LjIxLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAozMTAwMDAwLDIwMjUtMDIsMjAyNSxUUFQsNi4xOCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMzEwMDAwMCwyMDI1LTA4LDIwMjUsVFBULDYuMDUscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjMxMDAwMDAsMjAyNS0xMSwyMDI1LFRQVCw2LjMxLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAozMjAwMDAwLDIwMjQtMDIsMjAyNCxUUFQsNi45MSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMzIwMDAwMCwyMDI0LTA4LDIwMjQsVFBULDYuNzUscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjMyMDAwMDAsMjAyNS0wMiwyMDI1LFRQVCw2Ljc0LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAozMjAwMDAwLDIwMjUtMDgsMjAyNSxUUFQsNi43NyxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMzIwMDAwMCwyMDI1LTExLDIwMjUsVFBULDYuNjYscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjMzMDAwMDAsMjAyNC0wMiwyMDI0LFRQVCw0LjM5LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAozMzAwMDAwLDIwMjQtMDgsMjAyNCxUUFQsNC43OCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMzMwMDAwMCwyMDI1LTAyLDIwMjUsVFBULDQuMzMscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjMzMDAwMDAsMjAyNS0wOCwyMDI1LFRQVCw0LjY2LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAozMzAwMDAwLDIwMjUtMTEsMjAyNSxUUFQsNC4zMixwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMzQwMDAwMCwyMDI0LTAyLDIwMjQsVFBULDMuMjQscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjM0MDAwMDAsMjAyNC0wOCwyMDI0LFRQVCwzLjQ4LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAozNDAwMDAwLDIwMjUtMDIsMjAyNSxUUFQsMy4xOCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMzQwMDAwMCwyMDI1LTA4LDIwMjUsVFBULDMuNDYscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjM0MDAwMDAsMjAyNS0xMSwyMDI1LFRQVCwzLjMwLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAozNTAwMDAwLDIwMjQtMDIsMjAyNCxUUFQsMy43NCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMzUwMDAwMCwyMDI0LTA4LDIwMjQsVFBULDQuMTkscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjM1MDAwMDAsMjAyNS0wMiwyMDI1LFRQVCwzLjYxLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAozNTAwMDAwLDIwMjUtMDgsMjAyNSxUUFQsMy44OCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMzUwMDAwMCwyMDI1LTExLDIwMjUsVFBULDMuNzEscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjM2MDAwMDAsMjAyNC0wMiwyMDI0LFRQVCw3LjAyLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAozNjAwMDAwLDIwMjQtMDgsMjAyNCxUUFQsNi42OCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMzYwMDAwMCwyMDI1LTAyLDIwMjUsVFBULDYuNjQscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjM2MDAwMDAsMjAyNS0wOCwyMDI1LFRQVCw2LjY5LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAozNjAwMDAwLDIwMjUtMTEsMjAyNSxUUFQsNi42MyxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNTEwMDAwMCwyMDI0LTAyLDIwMjQsVFBULDEuODcscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjUxMDAwMDAsMjAyNC0wOCwyMDI0LFRQVCwxLjc5LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo1MTAwMDAwLDIwMjUtMDIsMjAyNSxUUFQsMS41OCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNTEwMDAwMCwyMDI1LTA4LDIwMjUsVFBULDEuNDkscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjUxMDAwMDAsMjAyNS0xMSwyMDI1LFRQVCwxLjQ1LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo1MjAwMDAwLDIwMjQtMDIsMjAyNCxUUFQsMy4zMCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNTIwMDAwMCwyMDI0LTA4LDIwMjQsVFBULDIuNzMscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjUyMDAwMDAsMjAyNS0wMiwyMDI1LFRQVCwzLjIyLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo1MjAwMDAwLDIwMjUtMDgsMjAyNSxUUFQsMy4wNixwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNTIwMDAwMCwyMDI1LTExLDIwMjUsVFBULDMuMDUscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjUzMDAwMDAsMjAyNC0wMiwyMDI0LFRQVCwzLjE3LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo1MzAwMDAwLDIwMjQtMDgsMjAyNCxUUFQsMy4wMixwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNTMwMDAwMCwyMDI1LTAyLDIwMjUsVFBULDMuMjMscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjUzMDAwMDAsMjAyNS0wOCwyMDI1LFRQVCwzLjMxLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo1MzAwMDAwLDIwMjUtMTEsMjAyNSxUUFQsMy4xMCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNjEwMDAwMCwyMDI0LTAyLDIwMjQsVFBULDQuMjAscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjYxMDAwMDAsMjAyNC0wOCwyMDI0LFRQVCw0Ljg2LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo2MTAwMDAwLDIwMjUtMDIsMjAyNSxUUFQsNC4yMyxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNjEwMDAwMCwyMDI1LTA4LDIwMjUsVFBULDQuODIscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjYxMDAwMDAsMjAyNS0xMSwyMDI1LFRQVCw0LjYzLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo2MjAwMDAwLDIwMjQtMDIsMjAyNCxUUFQsMy42NyxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNjIwMDAwMCwyMDI0LTA4LDIwMjQsVFBULDQuMDEscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjYyMDAwMDAsMjAyNS0wMiwyMDI1LFRQVCwzLjQ3LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo2MjAwMDAwLDIwMjUtMDgsMjAyNSxUUFQsMy45NyxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNjIwMDAwMCwyMDI1LTExLDIwMjUsVFBULDMuNDQscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjYzMDAwMDAsMjAyNC0wMiwyMDI0LFRQVCwzLjg5LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo2MzAwMDAwLDIwMjQtMDgsMjAyNCxUUFQsNC4yMCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNjMwMDAwMCwyMDI1LTAyLDIwMjUsVFBULDMuOTQscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjYzMDAwMDAsMjAyNS0wOCwyMDI1LFRQVCw0LjE2LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo2MzAwMDAwLDIwMjUtMTEsMjAyNSxUUFQsNC4xMCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNjQwMDAwMCwyMDI0LTAyLDIwMjQsVFBULDUuNzUscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjY0MDAwMDAsMjAyNC0wOCwyMDI0LFRQVCw1LjE0LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo2NDAwMDAwLDIwMjUtMDIsMjAyNSxUUFQsNS4zMyxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNjQwMDAwMCwyMDI1LTA4LDIwMjUsVFBULDUuMTgscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjY0MDAwMDAsMjAyNS0xMSwyMDI1LFRQVCw1LjIwLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo2NTAwMDAwLDIwMjQtMDIsMjAyNCxUUFQsNC4wMSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNjUwMDAwMCwyMDI0LTA4LDIwMjQsVFBULDMuOTAscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjY1MDAwMDAsMjAyNS0wMiwyMDI1LFRQVCwzLjkwLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo2NTAwMDAwLDIwMjUtMDgsMjAyNSxUUFQsMy44NSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNjUwMDAwMCwyMDI1LTExLDIwMjUsVFBULDMuODMscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjcxMDAwMDAsMjAyNC0wMiwyMDI0LFRQVCw1Ljk4LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo3MTAwMDAwLDIwMjQtMDgsMjAyNCxUUFQsNS44NSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNzEwMDAwMCwyMDI1LTAyLDIwMjUsVFBULDYuMDMscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjcxMDAwMDAsMjAyNS0wOCwyMDI1LFRQVCw1Ljk5LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo3MTAwMDAwLDIwMjUtMTEsMjAyNSxUUFQsNS43OCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNzIwMDAwMCwyMDI0LTAyLDIwMjQsVFBULDMuMTUscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjcyMDAwMDAsMjAyNC0wOCwyMDI0LFRQVCwyLjk0LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo3MjAwMDAwLDIwMjUtMDIsMjAyNSxUUFQsMy4wMixwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNzIwMDAwMCwyMDI1LTA4LDIwMjUsVFBULDIuOTIscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjcyMDAwMDAsMjAyNS0xMSwyMDI1LFRQVCwyLjg5LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo3MzAwMDAwLDIwMjQtMDIsMjAyNCxUUFQsNC45MCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNzMwMDAwMCwyMDI0LTA4LDIwMjQsVFBULDQuMTkscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjczMDAwMDAsMjAyNS0wMiwyMDI1LFRQVCw0Ljk2LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo3MzAwMDAwLDIwMjUtMDgsMjAyNSxUUFQsNC4yMSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNzMwMDAwMCwyMDI1LTExLDIwMjUsVFBULDQuNDUscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjc0MDAwMDAsMjAyNC0wMiwyMDI0LFRQVCwzLjIyLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo3NDAwMDAwLDIwMjQtMDgsMjAyNCxUUFQsMy4wOSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNzQwMDAwMCwyMDI1LTAyLDIwMjUsVFBULDMuMjcscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjc0MDAwMDAsMjAyNS0wOCwyMDI1LFRQVCwzLjMxLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo3NDAwMDAwLDIwMjUtMTEsMjAyNSxUUFQsMy4zMyxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNzUwMDAwMCwyMDI0LTAyLDIwMjQsVFBULDMuMDUscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjc1MDAwMDAsMjAyNC0wOCwyMDI0LFRQVCwzLjEzLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo3NTAwMDAwLDIwMjUtMDIsMjAyNSxUUFQsMy4xMixwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNzUwMDAwMCwyMDI1LTA4LDIwMjUsVFBULDMuNDIscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjc1MDAwMDAsMjAyNS0xMSwyMDI1LFRQVCwzLjIzLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo3NjAwMDAwLDIwMjQtMDIsMjAyNCxUUFQsMy4wMixwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNzYwMDAwMCwyMDI0LTA4LDIwMjQsVFBULDIuNjgscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjc2MDAwMDAsMjAyNS0wMiwyMDI1LFRQVCwzLjE3LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo3NjAwMDAwLDIwMjUtMDgsMjAyNSxUUFQsMi44NixwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKNzYwMDAwMCwyMDI1LTExLDIwMjUsVFBULDMuMDEscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjgxMDAwMDAsMjAyNC0wMiwyMDI0LFRQVCw1Ljk2LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo4MTAwMDAwLDIwMjQtMDgsMjAyNCxUUFQsNi4xMSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKODEwMDAwMCwyMDI1LTAyLDIwMjUsVFBULDUuOTUscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjgxMDAwMDAsMjAyNS0wOCwyMDI1LFRQVCw2LjI3LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo4MTAwMDAwLDIwMjUtMTEsMjAyNSxUUFQsNi4xMSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKODIwMDAwMCwyMDI0LTAyLDIwMjQsVFBULDQuMTYscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjgyMDAwMDAsMjAyNC0wOCwyMDI0LFRQVCw0LjAzLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo4MjAwMDAwLDIwMjUtMDIsMjAyNSxUUFQsNC4yNixwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKODIwMDAwMCwyMDI1LTA4LDIwMjUsVFBULDQuNTUscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjgyMDAwMDAsMjAyNS0xMSwyMDI1LFRQVCw0LjQ0LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo5MTAwMDAwLDIwMjQtMDIsMjAyNCxUUFQsNC4zMSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKOTEwMDAwMCwyMDI0LTA4LDIwMjQsVFBULDQuMTMscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjkxMDAwMDAsMjAyNS0wMiwyMDI1LFRQVCw0LjIxLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo5MTAwMDAwLDIwMjUtMDgsMjAyNSxUUFQsNC41NSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKOTEwMDAwMCwyMDI1LTExLDIwMjUsVFBULDQuMzQscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjkyMDAwMDAsMjAyNC0wMiwyMDI0LFRQVCw2LjAyLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo5MjAwMDAwLDIwMjQtMDgsMjAyNCxUUFQsNi40OCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKOTIwMDAwMCwyMDI1LTAyLDIwMjUsVFBULDYuNjEscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjkyMDAwMDAsMjAyNS0wOCwyMDI1LFRQVCw2Ljg1LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo5MjAwMDAwLDIwMjUtMTEsMjAyNSxUUFQsNi41NixwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKOTQwMDAwMCwyMDI0LTAyLDIwMjQsVFBULDUuODEscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjk0MDAwMDAsMjAyNC0wOCwyMDI0LFRQVCw2LjQ4LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo5NDAwMDAwLDIwMjUtMDIsMjAyNSxUUFQsNi45MixwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKOTQwMDAwMCwyMDI1LTA4LDIwMjUsVFBULDYuOTYscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjk0MDAwMDAsMjAyNS0xMSwyMDI1LFRQVCw3LjA4LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo5NTAwMDAwLDIwMjQtMDIsMjAyNCxUUFQsNC43NSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKOTUwMDAwMCwyMDI0LTA4LDIwMjQsVFBULDQuMDUscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjk1MDAwMDAsMjAyNS0wMiwyMDI1LFRQVCw0LjkwLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo5NTAwMDAwLDIwMjUtMDgsMjAyNSxUUFQsNC4wNCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKOTUwMDAwMCwyMDI1LTExLDIwMjUsVFBULDMuODkscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjk2MDAwMDAsMjAyNC0wMiwyMDI0LFRQVCwyLjQ5LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo5NjAwMDAwLDIwMjQtMDgsMjAyNCxUUFQsMi43NSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKOTYwMDAwMCwyMDI1LTAyLDIwMjUsVFBULDMuNTUscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjk2MDAwMDAsMjAyNS0wOCwyMDI1LFRQVCwzLjYyLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo5NjAwMDAwLDIwMjUtMTEsMjAyNSxUUFQsMy43NCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKOTcwMDAwMCwyMDI0LTAyLDIwMjQsVFBULDEuMTgscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjk3MDAwMDAsMjAyNC0wOCwyMDI0LFRQVCwxLjMyLHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAo5NzAwMDAwLDIwMjUtMDIsMjAyNSxUUFQsMS42OCxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKOTcwMDAwMCwyMDI1LTA4LDIwMjUsVFBULDEuNjgscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjk3MDAwMDAsMjAyNS0xMSwyMDI1LFRQVCwxLjU1LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAowMDAwMDAwLDIwMjQtMDIsMjAyNCxUUFQsNC44MixwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMDAwMDAwMCwyMDI0LTA4LDIwMjQsVFBULDQuOTEscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCjAwMDAwMDAsMjAyNS0wMiwyMDI1LFRQVCw0Ljc2LHBlcnNlbixUUFRfMjAyNTExLCxUT1RBTAowMDAwMDAwLDIwMjUtMDgsMjAyNSxUUFQsNC44NSxwZXJzZW4sVFBUXzIwMjUxMSwsVE9UQUwKMDAwMDAwMCwyMDI1LTExLDIwMjUsVFBULDQuNzQscGVyc2VuLFRQVF8yMDI1MTEsLFRPVEFMCg==\", BinaryEncoding.Base64),",
+                "    Rows = Csv.Document(Snapshot, [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Rows, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"region_code\", type text}, {\"observation_period\", type text}, {\"year\", Int64.Type}, {\"indicator_code\", type text}, {\"value\", type number}, {\"unit\", type text}, {\"source_id\", type text}, {\"revision\", type text}, {\"gender\", type text}}, \"en-US\")",
+                "in",
+                "    Table.RenameColumns(Typed, {{\"observation_period\", \"Periode\"}, {\"year\", \"Tahun\"}, {\"unit\", \"Satuan\"}, {\"source_id\", \"Sumber\"}})"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "TPT",
+            "expression": "CALCULATE(IF(COUNTROWS('FactUnemployment') = 1, MAX('FactUnemployment'[value])), KEEPFILTERS('FactUnemployment'[indicator_code] = \"TPT\"))",
+            "formatString": "#,0.00\"%\"",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "TPT 2024-02",
+            "expression": "CALCULATE(IF(COUNTROWS('FactUnemployment') = 1, MAX('FactUnemployment'[value])), KEEPFILTERS('FactUnemployment'[indicator_code] = \"TPT\"), KEEPFILTERS('FactUnemployment'[Periode] = \"2024-02\"), KEEPFILTERS('DimRegion'[Tingkat] = \"Province\"))",
+            "formatString": "#,0.00\"%\"",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "TPT 2024-08",
+            "expression": "CALCULATE(IF(COUNTROWS('FactUnemployment') = 1, MAX('FactUnemployment'[value])), KEEPFILTERS('FactUnemployment'[indicator_code] = \"TPT\"), KEEPFILTERS('FactUnemployment'[Periode] = \"2024-08\"), KEEPFILTERS('DimRegion'[Tingkat] = \"Province\"))",
+            "formatString": "#,0.00\"%\"",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "TPT 2025-02",
+            "expression": "CALCULATE(IF(COUNTROWS('FactUnemployment') = 1, MAX('FactUnemployment'[value])), KEEPFILTERS('FactUnemployment'[indicator_code] = \"TPT\"), KEEPFILTERS('FactUnemployment'[Periode] = \"2025-02\"), KEEPFILTERS('DimRegion'[Tingkat] = \"Province\"))",
+            "formatString": "#,0.00\"%\"",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "TPT 2025-08",
+            "expression": "CALCULATE(IF(COUNTROWS('FactUnemployment') = 1, MAX('FactUnemployment'[value])), KEEPFILTERS('FactUnemployment'[indicator_code] = \"TPT\"), KEEPFILTERS('FactUnemployment'[Periode] = \"2025-08\"), KEEPFILTERS('DimRegion'[Tingkat] = \"Province\"))",
+            "formatString": "#,0.00\"%\"",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "TPT 2025-11",
+            "expression": "CALCULATE(IF(COUNTROWS('FactUnemployment') = 1, MAX('FactUnemployment'[value])), KEEPFILTERS('FactUnemployment'[indicator_code] = \"TPT\"), KEEPFILTERS('FactUnemployment'[Periode] = \"2025-11\"), KEEPFILTERS('DimRegion'[Tingkat] = \"Province\"))",
+            "formatString": "#,0.00\"%\"",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "Kartu TPT 2025-11",
+            "expression": "CALCULATE(IF(COUNTROWS('FactUnemployment') = 1, MAX('FactUnemployment'[value])), KEEPFILTERS('FactUnemployment'[indicator_code] = \"TPT\"), KEEPFILTERS('FactUnemployment'[Periode] = \"2025-11\"), KEEPFILTERS('DimRegion'[region_code] =\n            IF(ISCROSSFILTERED('DimRegion'[region_code]),\n               SELECTEDVALUE('DimRegion'[region_code]), \"0000000\")))",
+            "formatString": "#,0.00\"%\"",
+            "displayFolder": "Indikator"
+          },
+          {
+            "name": "Observasi",
+            "expression": "COUNTROWS('FactHDI') + COUNTROWS('FactPDRB') + COUNTROWS('FactPoverty') + COUNTROWS('FactUnemployment')",
+            "formatString": "#,0"
+          },
+          {
+            "name": "TPT survei",
+            "expression": "IF(\n        ISCROSSFILTERED('DimRegion'[region_code]), [TPT],\n        CALCULATE([TPT], 'DimRegion'[region_code] = \"0000000\"))",
+            "formatString": "0.00\"%\""
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "91749325-23ac-5bec-a4e3-7dde1656ed3c",
+        "fromTable": "FactHDI",
+        "fromColumn": "region_code",
+        "toTable": "DimRegion",
+        "toColumn": "region_code",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "52067197-05ca-5a5b-9502-07706209fe1b",
+        "fromTable": "FactHDI",
+        "fromColumn": "Tahun",
+        "toTable": "DimYear",
+        "toColumn": "Tahun",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "1e5c345e-5727-503e-b57c-9615db52c21a",
+        "fromTable": "FactHDI",
+        "fromColumn": "Sumber",
+        "toTable": "DimSource",
+        "toColumn": "Sumber",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "93f8be5d-9424-5d0c-86af-7f852f864832",
+        "fromTable": "FactPDRB",
+        "fromColumn": "region_code",
+        "toTable": "DimRegion",
+        "toColumn": "region_code",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "3bbf0019-15b0-547d-8d59-2ade96f18349",
+        "fromTable": "FactPDRB",
+        "fromColumn": "Tahun",
+        "toTable": "DimYear",
+        "toColumn": "Tahun",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "18961ceb-52b4-520e-ba5b-894560f1bf70",
+        "fromTable": "FactPDRB",
+        "fromColumn": "Sumber",
+        "toTable": "DimSource",
+        "toColumn": "Sumber",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "8bce0ba7-ebe0-5a2b-84f0-bff36e18e292",
+        "fromTable": "FactPoverty",
+        "fromColumn": "region_code",
+        "toTable": "DimRegion",
+        "toColumn": "region_code",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "97881902-2334-5535-a0b1-dcb1ca57dcb9",
+        "fromTable": "FactPoverty",
+        "fromColumn": "Tahun",
+        "toTable": "DimYear",
+        "toColumn": "Tahun",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "c3c5cad8-b045-5122-8edb-0c140d1782ee",
+        "fromTable": "FactPoverty",
+        "fromColumn": "Sumber",
+        "toTable": "DimSource",
+        "toColumn": "Sumber",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "7a39fbd2-28be-5ed7-8d56-edb0160bab1c",
+        "fromTable": "FactUnemployment",
+        "fromColumn": "region_code",
+        "toTable": "DimRegion",
+        "toColumn": "region_code",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "9c0ba2c5-d644-50aa-a36e-9f4c75672d0d",
+        "fromTable": "FactUnemployment",
+        "fromColumn": "Tahun",
+        "toTable": "DimYear",
+        "toColumn": "Tahun",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "0b57e687-a9cb-542d-9381-0c3d2ae4a41f",
+        "fromTable": "FactUnemployment",
+        "fromColumn": "Sumber",
+        "toTable": "DimSource",
+        "toColumn": "Sumber",
+        "crossFilteringBehavior": "oneDirection"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+# PDRB tahunan · VERIFIED dengan peringatan
+
+[ADHB](https://www.bps.go.id/id/statistics-table/3/WkdVMWRYVnBkMnBvVEhKSVkyWXhNblZtTjJSbmR6MDkjMw%3D%3D/produk-domestik-regional-bruto-atas-dasar-harga-berlaku-menurut-provinsi--miliar-rupiah---2022.html?year=2025) dan [ADHK 2010](https://www.bps.go.id/id/statistics-table/3/YjJ0WGNERmxhMUV5UkdoeFIwSXJjRUo0ZERGalVUMDkjMw%3D%3D/produk-domestik-regional-bruto-atas-dasar-harga-konstan-2010--menurut-provinsi--2014.html?year=2025) diunduh dengan parameter year 2024 dan 2025. Lihat source_registry.csv untuk judul, waktu dan berkas. Respons default sempat memuat pesan gagal walaupun HTTP 200. Parser memeriksa isi tabel, periode, kolom dan cakupan.
+
+Empat tabel mencantumkan masing-masing 38 provinsi dengan kode BPS tujuh digit, total semua sektor dalam miliar rupiah. Aceh ADHB 243.202,15 dan 257.502,43. ADHK 153.780,49 dan 158.340,39. Papua Pegunungan ADHK 13.798,74 dan 14.315,57. Urutan 2024 lalu 2025. Penanda * sementara dan ** sangat sementara. Catatan generik yang tidak konsisten dijelaskan di decision_log.md. Tidak ada deret nasional, triwulanan atau sektor dalam empat tabel ini.

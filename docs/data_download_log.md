@@ -1,0 +1,24 @@
+# Log pengambilan data BPS
+
+Sembilan tabel dari delapan berkas asli. Tabel 7 dan 8 berbagi satu PDF kemiskinan. Setiap baris [inventaris](data_inventory.csv) dan [register](source_registry.csv) merepresentasikan satu tabel sumber. Periode awal dan akhir hanya berlaku untuk observasi yang diperiksa.
+
+| Sumber | Waktu perolehan | Arsip | Ukuran byte | SHA-256 |
+|---|---|---|---:|---|
+| [ADHB_2024](https://www.bps.go.id/id/statistics-table/3/WkdVMWRYVnBkMnBvVEhKSVkyWXhNblZtTjJSbmR6MDkjMw%3D%3D/produk-domestik-regional-bruto-atas-dasar-harga-berlaku-menurut-provinsi--miliar-rupiah---2022.html?year=2024) | 2026-12-13T03:23:31.518624+00:00 | [Arsip](../data/raw/pdrb_series/0.html) | 125941 | `f432fa6be4c4fb913a20bc00570d7bd3b9cef5ff2d285860a1dcc04b6480da72` |
+| [ADHB_2025](https://www.bps.go.id/id/statistics-table/3/WkdVMWRYVnBkMnBvVEhKSVkyWXhNblZtTjJSbmR6MDkjMw%3D%3D/produk-domestik-regional-bruto-atas-dasar-harga-berlaku-menurut-provinsi--miliar-rupiah---2022.html?year=2025) | 2026-12-13T03:22:57.065768+00:00 | [Arsip](../data/raw/pdrb/0.html) | 125903 | `73b819f100db21592dc5c2ee01c4c76a6dd3dd7f3d4e6362fefab65282a8fcb5` |
+| [ADHK_2024](https://www.bps.go.id/id/statistics-table/3/YjJ0WGNERmxhMUV5UkdoeFIwSXJjRUo0ZERGalVUMDkjMw%3D%3D/produk-domestik-regional-bruto-atas-dasar-harga-konstan-2010--menurut-provinsi--2014.html?year=2024) | 2026-12-13T03:23:31.501506+00:00 | [Arsip](../data/raw/pdrb_series/2.html) | 125864 | `ce8d5287aad67c2e34b061e533613dd378042b8a8d4275a35c8c8c651f11bb02` |
+| [ADHK_2025](https://www.bps.go.id/id/statistics-table/3/YjJ0WGNERmxhMUV5UkdoeFIwSXJjRUo0ZERGalVUMDkjMw%3D%3D/produk-domestik-regional-bruto-atas-dasar-harga-konstan-2010--menurut-provinsi--2014.html?year=2025) | 2026-12-13T03:23:31.518624+00:00 | [Arsip](../data/raw/pdrb_series/1.html) | 126001 | `07e1e859d14d8104db039c4dd3daf7bbfa8f4b123746a1000d81b0433d1f6c1a` |
+| [IPM_2024](https://www.bps.go.id/id/statistics-table/3/V25GaFNHaExaMnhITm1sWmRrUlJZelJzYUc1SGR6MDkjMw%3D%3D/indeks-pembangunan-manusia-menurut-provinsi--2022.html?year=2024) | 2026-12-13T03:22:40.813068+00:00 | [Arsip](../data/raw/ipm/ipm_provinsi_2024_20261213T032240Z.html) | 123204 | `8efff870f825a021f79c1ac274029cc5bf49737c3dff13203d1ec5b1622f02bf` |
+| [IPM_2025](https://www.bps.go.id/id/statistics-table/3/V25GaFNHaExaMnhITm1sWmRrUlJZelJzYUc1SGR6MDkjMw%3D%3D/indeks-pembangunan-manusia-menurut-provinsi--2022.html?year=2025) | 2026-12-13T03:22:39.599038+00:00 | [Arsip](../data/raw/ipm/ipm_provinsi_2025_20261213T032239Z.html) | 123204 | `0d76526b3ffdfc88174fa0c84bee7d1f2d810abf404bc4eb5eb6922007b02339` |
+| [POV_RATE_2025](https://www.bps.go.id/id/pressrelease/2026/02/05/2536/profil-kemiskinan.html) | 2026-12-13T10:22:29.984667+07:00 | [Arsip](../data/raw/poverty/BPS_BRS_2536_2025-09.pdf) | 2757859 | `a058a43eaea42ab0cafd4c4d0ef8a97d869209fbc30c7397c02eb7bbba96e6f0` |
+| [POV_COUNT_2025](https://www.bps.go.id/id/pressrelease/2026/02/05/2536/profil-kemiskinan.html) | 2026-12-13T10:22:29.984667+07:00 | [Arsip](../data/raw/poverty/BPS_BRS_2536_2025-09.pdf) | 2757859 | `a058a43eaea42ab0cafd4c4d0ef8a97d869209fbc30c7397c02eb7bbba96e6f0` |
+| [TPT_202511](https://papua.bps.go.id/id/pressrelease/2026/02/06/1426/keadaan-ketenagakerjaan-provinsi-papua-pegunungan--november-2025.html) | 2026-12-13T10:22:39.629136+07:00 | [Arsip](../data/raw/tpt/bps-brs-202511.pdf) | 3146666 | `8af97b3b74e2578a558b00046f9c48e51ccd46b655deaf4d20da24de32a617db` |
+
+## Batas verifikasi
+
+- **PASS** — Enam halaman tabel HTML dan dua PDF cocok dengan SHA-256 yang dicatat saat pemeriksaan. Waktu pengambilan PDRB mengacu pada waktu modifikasi berkas asli saat pertama disimpan, dalam UTC. Pembuatan ulang register mempertahankan waktu tersebut.
+- **WARNING** — Judul dan nama kolom kedua seri ADHK menyatakan harga konstan 2010. Metadata generik PDB nominal bertentangan dengan keduanya. Catatan PDRB menyebut 34 provinsi, namun tiap tabel memiliki 38 baris provinsi. Gunakan nilai provinsi apa adanya. Tidak ada baris PDB Indonesia. Nilai 2024 sementara, 2025 sangat sementara.
+- **PASS** — [IPM](research/ipm.md) mencakup dua tahun. [Kemiskinan](research/poverty.md) mencakup Maret dan September 2025. [TPT](research/tpt.md) mencakup Februari dan Agustus 2024, Februari, Agustus dan November 2025. Tautan TPT menuju halaman rilis berfungsi sebagai petunjuk. Bukti yang diperiksa adalah PDF resmi BPS.
+- **WARNING** — Berkas eksplorasi di luar register dikecualikan. Cakupan kabupaten/kota, tahun lain dan revisi terdahulu memerlukan pemeriksaan terpisah.
+
+Jalankan `python -B scripts/registry.py` dari akar proyek untuk memeriksa arsip dan menyusun ulang ketiga dokumen secara luring. Simpan perubahan sumber sebagai arsip baru, catat revisi, dan tinjau ulang sebelum mengaktifkannya. Perubahan hash menghentikan proses sebelum penulisan.
