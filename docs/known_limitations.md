@@ -8,3 +8,4 @@
 - Angka Power BI menggunakan format model en-US. Sebagian label grafik yang panjang disingkat oleh Power BI. Nama lengkap dapat dilihat pada tabel dan tooltip. Gulir tabel untuk melihat seluruh baris.
 - Data tertanam menjadikan laporan portabel. Refresh membaca ulang versi yang sama. Pengambilan rilis berikutnya dilakukan manual dan harus ditinjau sebelum diaktifkan. Laporan belum dipublikasikan ke layanan daring.
 - Uji Desktop mencakup skenario terpilih pada satu komputer. Semua permutasi filter, pembaca layar dan performa pada perangkat lain belum diuji. Tangkapan layar utuh menampilkan bilah akun Power BI. Tinjau sebelum dibagikan ke publik.
+- Laporan dipublikasikan ke Power BI Service (My workspace) pada 13 Desember 2026 melalui Power BI REST API, karena login Power BI Desktop gagal. Tautan layanan memerlukan akun Power BI. Tautan publik (Publish to web) belum dibuat.
